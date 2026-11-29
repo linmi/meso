@@ -3,6 +3,18 @@
     <channel>
         <title>Meso</title>
         <item>
+            <title>0.3.6</title>
+            <pubDate>Mon, 30 Nov 2026 03:05:51 +0800</pubDate>
+            <link>https://github.com/linmi/meso/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:minimumUpdateVersion>1154</sparkle:minimumUpdateVersion>
+            <sparkle:version>12607</sparkle:version>
+            <sparkle:shortVersionString>0.3.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.6-beta.12607/Meso-0.3.6-beta.12607-apple-silicon.tar.xz" length="34917844" type="application/octet-stream" sparkle:edSignature="iQeWsSfISpbag2tG2T7T7TYlHe8KgMCakm9FI/khjSSRs0sHYWa70m1TJx9jPmO6M4fL83YGyesDBb1WzMqHDg=="/>
+        </item>
+        <item>
             <title>0.3.5</title>
             <pubDate>Fri, 27 Nov 2026 18:45:04 +0800</pubDate>
             <link>https://github.com/linmi/meso/releases</link>
