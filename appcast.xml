@@ -220,15 +220,18 @@ Requires macOS 14 or later. Ports, cables and displays need a Mac with Apple sil
         </item>
         <item>
             <title>0.3.6</title>
-            <pubDate>Mon, 30 Nov 2026 03:05:51 +0800</pubDate>
+            <pubDate>Mon, 30 Nov 2026 20:38:40 +0800</pubDate>
             <link>https://github.com/linmi/meso/releases</link>
             <sparkle:channel>beta</sparkle:channel>
             <sparkle:minimumUpdateVersion>1154</sparkle:minimumUpdateVersion>
-            <sparkle:version>12607</sparkle:version>
+            <sparkle:version>12642</sparkle:version>
             <sparkle:shortVersionString>0.3.6</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.6-beta.12607/Meso-0.3.6-beta.12607-apple-silicon.tar.xz" length="34917844" type="application/octet-stream" sparkle:edSignature="iQeWsSfISpbag2tG2T7T7TYlHe8KgMCakm9FI/khjSSRs0sHYWa70m1TJx9jPmO6M4fL83YGyesDBb1WzMqHDg=="/>
+            <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.6-beta.12642/Meso-0.3.6-beta.12642-apple-silicon.tar.xz" length="35392756" type="application/octet-stream" sparkle:edSignature="xHWWXgIieBGyO/GovpXUc2Q3Vi36XTHA/qyOQBlhxWRnESQue1TiJSeHFd2wYvxsbk+cy93vrVvEZdolOiSZAg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.6-beta.12642/Meso12642-12607-apple-silicon.delta" sparkle:deltaFrom="12607" length="10941918" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="OvBzVkbTI1/ct5xJV8SrDU80uFdakPl7LiwBPqJ7FcU/ndEFgsgOp3/R+lbDqtbf5yDJ+1u6/Mit+x9brYjABw=="/>
+            </sparkle:deltas>
         </item>
     </channel>
 </rss>
