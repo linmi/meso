@@ -220,19 +220,20 @@ Requires macOS 14 or later. Ports, cables and displays need a Mac with Apple sil
         </item>
         <item>
             <title>0.3.6</title>
-            <pubDate>Wed, 02 Dec 2026 17:25:48 +0800</pubDate>
+            <pubDate>Wed, 02 Dec 2026 21:01:26 +0800</pubDate>
             <link>https://github.com/linmi/meso/releases</link>
             <sparkle:channel>beta</sparkle:channel>
             <sparkle:minimumUpdateVersion>1154</sparkle:minimumUpdateVersion>
-            <sparkle:version>12755</sparkle:version>
+            <sparkle:version>12759</sparkle:version>
             <sparkle:shortVersionString>0.3.6</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.6-beta.12755/Meso-0.3.6-beta.12755-apple-silicon.tar.xz" length="37348388" type="application/octet-stream" sparkle:edSignature="0ETDuDpNnpzAFQAyLYklX8KRbmaHS/fDYF94em0GhzrStJR6YOSum58HQbkz8FgP3egWzmCrAGC51+4dH3DqDw=="/>
+            <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.6-beta.12759/Meso-0.3.6-beta.12759-apple-silicon.tar.xz" length="37450892" type="application/octet-stream" sparkle:edSignature="h+QHL5XubC0yBcrIoWxLPG36vX4XhQEGoGiDGXKaN/jL4cpKnWaWrh2kMoev5C3nBU8yPBiwKU5UJrgCp832CA=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.6-beta.12755/Meso12755-12675-apple-silicon.delta" sparkle:deltaFrom="12675" length="19206730" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="/0qcDE9yJ7SeZYt9u5pDF2kPi+0eohgY5DTFWydZpXAZSM/XXRaRkhqt/g3s2pgO+zTaK6Vb2R63oE0cMVw0Cg=="/>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.6-beta.12755/Meso12755-12642-apple-silicon.delta" sparkle:deltaFrom="12642" length="20728274" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="eA7M/hFRCjjIXu3sYauu3IG5Q+/fLkICvYFn03gDBj2xTp1F0IVkwNWdZXI+L0F0TZuOQIJFBkMoNuMUwXVhDQ=="/>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.6-beta.12755/Meso12755-12607-apple-silicon.delta" sparkle:deltaFrom="12607" length="21458154" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="XGOWZUnC6CDL0zUJa6yAwX0WawmmwU6mHrqZJi0s3u+7QifzqvRt+1opTE3dMtTUwWPYgcp9VS+21pIJ5La2Aw=="/>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.6-beta.12759/Meso12759-12755-apple-silicon.delta" sparkle:deltaFrom="12755" length="9518986" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="D93pacJPmMlzY9XW5ij3ofL6+p2OYH5V6Mazw4lXjDF7DR/YhGQM5Zts0NtLMnyKucVdYVeigDOZhipVLWXBCQ=="/>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.6-beta.12759/Meso12759-12675-apple-silicon.delta" sparkle:deltaFrom="12675" length="19718854" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="kgMlh6QoyI8jLp45vnwIJDX/fWDjfzBaCnnWycsaZtly8PGWPy4GfWSl0EoASn5LFHZjj1Mg/PTTj8Cwb+SxBA=="/>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.6-beta.12759/Meso12759-12642-apple-silicon.delta" sparkle:deltaFrom="12642" length="21141310" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="619u0fZ5Xl5yuL5+QR6O3/6crkmjkXnZ4Jy5+aRhGPijkuDHxbWhatzgd+P+j3TKVQNwcH+gUx3aO3qySFn0AA=="/>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.6-beta.12759/Meso12759-12607-apple-silicon.delta" sparkle:deltaFrom="12607" length="21876366" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="1AcBafi4y+vgeqLidx5qNOW5m4IqrLDColugtebiK8IyPd6fro5HCc+qgW9g8b13ql3Fp5cqmLchWHElkWECCw=="/>
             </sparkle:deltas>
         </item>
     </channel>
