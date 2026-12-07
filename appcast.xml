@@ -181,60 +181,43 @@ Requires macOS 14 or later. Ports, cables and displays need a Mac with Apple sil
             </sparkle:deltas>
         </item>
         <item>
-            <title>0.3.5</title>
-            <pubDate>Fri, 27 Nov 2026 18:45:04 +0800</pubDate>
-            <link>https://github.com/linmi/meso/releases</link>
-            <sparkle:minimumUpdateVersion>1154</sparkle:minimumUpdateVersion>
-            <sparkle:version>12174</sparkle:version>
-            <sparkle:shortVersionString>0.3.5</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## Meso 0.3.5
-
-### New
-
-- **Tabs & TouchPlay plugins**: Added the screen-edge **Tabs** drawer uniting browser tabs, app windows, AI chats, projects, categories, and URL deduplication, plus **TouchPlay** for multi-touch trackpad instruments, **Compression**, document-to-Markdown conversion, and individual switches for tool plugins installed straight from the store using packages carried inside Meso.app.
-- **Image Translation & local models**: Translate screen selections, windows, or images in place with bilingual hover cards and optional complex-layout analysis; added on-device writing, translation, and transcription models downloaded on demand, alongside new cloud and on-device providers.
-- **Teleprompter & recording upgrades**: Added a capture-invisible Teleprompter with voice sync, notch mode, and SRT export, plus recording resolution and FPS caps, custom cursor skins, pause power saving, a 12-color presentation pen, and an adjustable magnifier.
-- **Notch HUD & Translucent look**: Added a modular Notch HUD across displays for Now Playing, Calendar with meeting join, notices, batteries, and quick actions, and a new Translucent window style across Meso, Studio, and plugin windows.
-- **Devices, Voice & Feedback**: Added Virtual Keyboard mode supporting password fields and shared held modifiers across keyboards, VIA/Vial keymap editing, MX Master 4 force sensing and haptics, trackpad curves and gestures, interactive 3D device views, voice rewrite over selected text with Dictation History, in-app Feedback, and Feature Usage stats.
-
-### Improved
-
-- **Quick Notes, Clipboard & Launcher**: Upgraded Quick Notes to a block editor with document import and Connected Services; added Space preview and in-place editing in Clipboard; refined Launcher IME handling, scrolling, and matching.
-- **Speed & efficiency**: Faster Meso, Studio, and CLI startup with lower memory use through layered frameworks, GPU-accelerated recording export, and smoother high-refresh scrolling with a live Scroll Monitor.
-- **Controls & clarity**: Clearer error feedback when actions, plugins, or device writes fail, drag-to-reorder lists, faster Studio page switching, and no stray Dock bounce.
-
-### Fixed
-
-- Fixed system audio muted during dictation not restoring after a restart, and clarified paused remaps while Secure Input is active.
-- Fixed inverted mouse scroll direction resetting when Smooth scrolling is off, MX Master 4 haptics muting after wake, and high-refresh scroll glide glitches.
-- Fixed Clipboard preview stealing keyboard focus and crashes when previewing pictures or files.
-- Fixed cloud sync edge cases on interrupted or unreadable writes, Settings losing scroll position on subpage return, and multiple UI and refresh races.
-]]></description>
-            <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.5/Meso-0.3.5-apple-silicon.tar.xz" length="40506956" type="application/octet-stream" sparkle:edSignature="FncaNPCZr7CeEb53t8gYmqbz8QHiuZoCSGm+MKirAounKHnYNzBrelG7iH8yh08PlG2AwSaryHtjYzwJoirOAA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.5/Meso12174-12160-apple-silicon.delta" sparkle:deltaFrom="12160" length="14894530" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="S+APlM/XTmabACs0fy5I8X/tCVzDa3h1/5C8bI5ZYXegwqZHztxOiXVTcb4tRvgbW9skkyIojvvXANaf8dt/AQ=="/>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.5/Meso12174-12159-apple-silicon.delta" sparkle:deltaFrom="12159" length="14894182" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="dYs3ovXd2poM7LAAjrbJQivwA72AG+i+EEPtjIYFUKYo3Eg/O0YlOKmNwtSrNREqOUovM3UFhUoDa6Wzy17fBw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
             <title>0.3.6</title>
-            <pubDate>Mon, 07 Dec 2026 14:09:25 +0800</pubDate>
+            <pubDate>Mon, 07 Dec 2026 18:01:34 +0800</pubDate>
             <link>https://github.com/linmi/meso/releases</link>
-            <sparkle:channel>beta</sparkle:channel>
             <sparkle:minimumUpdateVersion>1154</sparkle:minimumUpdateVersion>
-            <sparkle:version>13075</sparkle:version>
+            <sparkle:version>13078</sparkle:version>
             <sparkle:shortVersionString>0.3.6</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.6-beta.13075/Meso-0.3.6-beta.13075-apple-silicon.tar.xz" length="37680616" type="application/octet-stream" sparkle:edSignature="veEpcv6wGTZFd0kuJ/fm+rBvZEsveOxdzoe6hySG0j8tSwffXGN/ek08TNENLcbvhes5ZCG0q6DuyzrD1SnnDw=="/>
+            <description sparkle:format="markdown"><![CDATA[## Meso 0.3.6
+
+### New
+
+- **Two-Finger Window Gestures**: Redesigned trackpad window gestures across title bars, Dock icons, and the menu bar with commit-on-lift, reverse undo, hint bubbles, Super Modifier support, and configurable sensitivity.
+- **Feishu & Lark Link Preview**: Connect Feishu CLI (`lark-cli`) in Settings › Connected Services to resolve real document titles and press Space for a lightweight outline and excerpt card in Clipboard, Shelf, and Launcher.
+- **Per-Display DDC/CI Control & Protection**: Added automatic DDC/CI health tracking (settling delay, exponential backoff, and disconnect quarantine) plus a per-display manual **DDC/CI** switch on external monitors that turns off all DDC/CI traffic and falls back to software dimming when needed.
+- **Streaming Local Dictation & Redaction**: Local dictation models now stream settled text incrementally without backspace flicker, and screenshot and clipboard editors add a background-color redaction tool.
+
+### Improved
+
+- **Startup, Memory & Battery**: Faster cold launch for Meso and Meso Studio, near-zero idle wakeups and CPU usage, on-demand launch for Downloader, TouchPlay, and hardware plugins, lower memory use in Clipboard, Tabs, and Capture, and smaller downloads.
+- **Faster Freeze and Capture**: Freeze and Capture now reuses cached screen-recording permission and settings so shortcut-triggered captures freeze the screen immediately, making it easier to capture open menus.
+- **Plugin Store & Polish**: Built-in plugins display clearly as built-in, tool download errors show clean localized messages instead of raw system error text, and display resolution pickers localize `(default)` and `(native)` labels.
+
+### Fixed
+
+- Fixed Quick Notes failing to download the `anydoc` document-import tool inside the sandbox, and localized its tool description.
+- Fixed Logitech G903 and MX Anywhere 2S horizontal scroll tilt mappings failing to take effect and improved wake-up recovery.
+- Fixed Wallpaper rolling back physical displays when a virtual display rejects wallpaper updates.
+- Fixed menu bar built-in display brightness falling out of sync after hardware brightness key presses, Action Bar overflow menus clearing text selections in WeChat, Feishu recording/screenshot shortcuts, and multiple crash classes.
+]]></description>
+            <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.6/Meso-0.3.6-apple-silicon.tar.xz" length="37673048" type="application/octet-stream" sparkle:edSignature="xZDQTrnLmhpu7ERwOAbfS1oml4EBKcjMmNQuDhWhvrV1s6EYUYzBbDfe2K0Rlo3/rXrCV8XGfrPjwoMr4HbMBw=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.6-beta.13075/Meso13075-13074-apple-silicon.delta" sparkle:deltaFrom="13074" length="347698" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="w0xsv+OH+Xpk2X1g5/6rQrH+lwX3jHfuq7Tkl/h82YHPQKestG1/VHP766ahTIyUisPrXNcdMbjRMih+uN4LBA=="/>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.6-beta.13075/Meso13075-13063-apple-silicon.delta" sparkle:deltaFrom="13063" length="8701898" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="vPDsPJl/g9aubu+fSq7TSV17mBOfbtovU2EDgqqOjJAVYTxlnKem/nj0clMEbs25hLTsr17h7bY3MkAbqTFsAA=="/>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.6-beta.13075/Meso13075-12759-apple-silicon.delta" sparkle:deltaFrom="12759" length="24285906" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="DLI2PgGL1L1j2iSK5+MlvwOv3qr3q3tI0YbT5GY37Pw5oBPUHLUmfKU33I//yeRlkcdHTrIk1/avRA7Fkn/bCg=="/>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.6-beta.13075/Meso13075-12755-apple-silicon.delta" sparkle:deltaFrom="12755" length="24552202" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="hBGr5AaAukYNMZFBe2ZgZDiFJN3ovDNaplyp5IkLkOACoXzaQ25ebtkvURkRZ6KDi9gZhIEOoeYn1AA0v7ZkCw=="/>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.6-beta.13075/Meso13075-12675-apple-silicon.delta" sparkle:deltaFrom="12675" length="29358534" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="5UfTagsoGdrisImCYQq8Fnbx+6lgvBXXmU8cRYC6pQmzRrPBDmHtiWf2+JsPeVWFuoBXz1/AzJzEVM93WHYiBw=="/>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.6/Meso13078-13075-apple-silicon.delta" sparkle:deltaFrom="13075" length="3942098" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8AdHsDQi0EtWo6HXs7pohu3kafNyzRIrO4FgvuPbFC0Mf6W49Hm0jmUrSycc+4O+P1UBZRDUH3zORiFT5ympBw=="/>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.6/Meso13078-13063-apple-silicon.delta" sparkle:deltaFrom="13063" length="8723086" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="bdrRPiiP02tFJ6FNzIo0kUN07Q7Eeufy7K3F8F2ZK7PKrnW5gYSvxGbrB/S0kdNUgdzmk8NiPJEbl2id1Hu1Aw=="/>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.6/Meso13078-12759-apple-silicon.delta" sparkle:deltaFrom="12759" length="24300714" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Y5D17D8A/KLBSRaqxw2L8v3aP+VwEJka4nSftwwox+bCPfmRIfsLkyAJ78H9u0HbNiSCEvhBdDoqtDqAQ9U2Bg=="/>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.6/Meso13078-12755-apple-silicon.delta" sparkle:deltaFrom="12755" length="24583162" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="liAJsf6StpbmPuDRzIUZuWa+T1tFpH6BB/Guhd8JJXY/bWiUFcjZF6UE5RFQhY9MAfiqUocte5DKgQTHbd0vCQ=="/>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.6/Meso13078-12675-apple-silicon.delta" sparkle:deltaFrom="12675" length="29384606" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="DZeMDfTq9wUI2hBBF9TqCTAVlxCElHAVGZ4cS7HXVpWBnop1MS+Et6gQxh3fJDmob6EkyyfVzgHh8FME89pnDA=="/>
             </sparkle:deltas>
         </item>
     </channel>
