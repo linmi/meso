@@ -220,5 +220,49 @@ Requires macOS 14 or later. Ports, cables and displays need a Mac with Apple sil
                 <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.6/Meso13078-12675-apple-silicon.delta" sparkle:deltaFrom="12675" length="29384606" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="DZeMDfTq9wUI2hBBF9TqCTAVlxCElHAVGZ4cS7HXVpWBnop1MS+Et6gQxh3fJDmob6EkyyfVzgHh8FME89pnDA=="/>
             </sparkle:deltas>
         </item>
+        <item>
+            <title>0.3.7</title>
+            <pubDate>Tue, 08 Dec 2026 08:04:59 +0800</pubDate>
+            <link>https://github.com/linmi/meso/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:minimumUpdateVersion>1154</sparkle:minimumUpdateVersion>
+            <sparkle:version>13101</sparkle:version>
+            <sparkle:shortVersionString>0.3.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## Meso 0.3.7 Beta
+
+This beta previews upcoming features and fixes after 0.3.6. It has had less testing than stable releases: install it only if you're happy to report what breaks.
+
+### New
+
+- **Shortcut Cheat Sheet**: Added an interactive shortcut cheat sheet with Studio wiring so you can quickly discover and browse active app shortcuts.
+- **Finder Enhancements**: Added Finder cut and paste, file lock and unlock, and favorite folders support.
+- **Mouse, Pointing & Window Focus**: Added pinch-zoom scroll, drag-scroll, mouse button swap, linear and per-app pointer speed curves, and hover-to-focus window activation.
+- **TouchPlay 8-bit Chiptune**: Added the 8-bit Chiptune instrument with 8-bit SFX preview pads, a live 64-point oscilloscope waveform display in Studio and the floating window, and the *8-bit Groove* demo piece.
+
+### Improved
+
+- **Capture & Film Quick Edit**: Added immediate and inline screenshot editing modes with copy-and-close support, redesigned film quick edit into a multi-track timeline sharing the screenshot editor's title bar, refined the floating quick preview card, and fixed multi-screen issues.
+- **Apple Silicon Fan Control**: Eliminated fan RPM spikes and drops with Ftst unlock, drift healing, and smoothed curve stepping.
+- **Mouse & Keyboard Support**: Improved USB, 2.4G, and Bluetooth composite mouse detection, added Logitech Signature K855 TKL keyboard layout, and hardened tilt-wheel guards and HID++ writes.
+
+### Fixed
+
+- **macOS 14 Launch Crash**: Avoided strong-linking `libswiftCoreAudio` `CATapDescription` Swift overlay symbols that caused `DYLD Code 4` launch crashes on older macOS 14 runtimes, and locked this class of crash with build-time and static checks.
+
+### Updates
+
+- This build follows the Beta channel and updates itself to later betas.
+]]></description>
+            <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.7-beta.13101/Meso-0.3.7-beta.13101-apple-silicon.tar.xz" length="37969172" type="application/octet-stream" sparkle:edSignature="1YsQCGhH19F0wHqajjUdy5MG2YWhAdlJVLQFATfQclcHeJdIgEtvD6B4v/ak/fndiUj8+fTMbsCuRS6tR2Q5Bg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.7-beta.13101/Meso13101-13078-apple-silicon.delta" sparkle:deltaFrom="13078" length="10527226" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="MEZCPEEZjQAE358BEx4RsKilf0BzmQhaJGFpNmltMKyhheLszfmGef82zvLEN8gekqvRB4SKKHt+m0YAxNThAg=="/>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.7-beta.13101/Meso13101-13075-apple-silicon.delta" sparkle:deltaFrom="13075" length="10692322" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="SYivUU8nwjE8URHNVPN1/BH5XszDWoU+Um53VbtF+kyRJctczKS/PQ/R0RXYgHknp54Adu0PVwG7wom2hubtDg=="/>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.7-beta.13101/Meso13101-13063-apple-silicon.delta" sparkle:deltaFrom="13063" length="11044358" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="QVmLNro0KZWt+ScW22TjNoRALhCxYybTXPqGSZkOyPCrCOn1IzQDwAGWzSQdtk8tRSmHrmdi7eYRPk/P6HYhDQ=="/>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.7-beta.13101/Meso13101-12759-apple-silicon.delta" sparkle:deltaFrom="12759" length="25035738" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Mc8NpQL86caoxdcF12gTyjwl32Czu/l8XpXasMiCyfpCTadhDmDWdu7U0G9P8Z+WM/E+KcBosZ2qXcjTYYdSBQ=="/>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.7-beta.13101/Meso13101-12755-apple-silicon.delta" sparkle:deltaFrom="12755" length="25322558" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="/GIwU1mEnDIEEuB2l1vhOHY/2GU9IFQ2makf6XyMaV6do6Bo+KQ7h+cJSfxDE+RSCiZe5qBX0h5JT+CeKScHDA=="/>
+            </sparkle:deltas>
+        </item>
     </channel>
 </rss>
