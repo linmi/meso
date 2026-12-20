@@ -4,6 +4,57 @@
         <title>Meso</title>
         <item>
             <title>0.3.7</title>
+            <pubDate>Sun, 20 Dec 2026 16:51:20 +0800</pubDate>
+            <link>https://github.com/linmi/meso/releases</link>
+            <sparkle:minimumUpdateVersion>1154</sparkle:minimumUpdateVersion>
+            <sparkle:version>13780</sparkle:version>
+            <sparkle:shortVersionString>0.3.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## Meso 0.3.7
+
+### New
+
+- **Shortcut Cheat Sheet**: Hold a modifier key to see the shortcuts of the app you’re using. It also lists the layers, chords, and sequences you set up in Meso.
+- **Mouse & Trackpad Gestures**: Draw strokes with the right button, combine two buttons, and use screen edges, pinch to zoom, and drag to scroll. Pointer speed can differ by app, and trackpad gestures have their own settings with live calibration.
+- **Keyboard**: Give a key one action when tapped and another when held, use double-tapped modifier keys as shortcuts, import existing remapping rules, and unlock Vial keyboards.
+- **Shelf**: Dock it at a screen edge, drop files on the menu bar icon, and keep several shelves with their own colors. Pin the actions you use most, combine images and PDFs into one PDF, and recognize text in files.
+- **Sound & Displays**: Software volume for outputs without their own volume control, equalizer presets for many headphones and speakers, and brightness keys that adjust the display under the pointer.
+- **USB Devices**: See how everything is connected to your Mac, including hubs and serial ports, in This Mac.
+- **Finder**: Cut and paste files, lock and unlock them, and open favorite folders from the Finder menu.
+- **Launcher & Notch**: Search people, groups, and bots in Feishu or Lark from Launcher, and choose a frosted or Liquid Glass material for the Notch.
+- **TouchPlay**: A new Chiptune instrument with a live waveform and a demo piece.
+
+### Improved
+
+- **Screenshots**: Scrolling Capture can scroll by itself and also works sideways. Added table and formula recognition, Collage Studio, watermarks, quick edits for recordings, settings in tabs, shortcut presets, and import of settings from other screenshot apps. Selections no longer snap to windows and elements by default; turn on Auto-Detect Selection in settings to bring this back.
+- **Clipboard**: Faster search in large histories, a way to pause recording or ignore the next copy, and eraser and blur tools for images.
+- **Meso Studio**: Rebuilt with native macOS controls across all pages, with redesigned headphone and iPhone pages and lower memory use when idle.
+- **Windows & Desktops**: Less stutter when switching windows with the Glass style, and no delay when switching desktops.
+- **Downloader**: Tells direct file links from web pages, and can show progress in the Notch.
+
+### Fixed
+
+- Fixed saving to exFAT and FAT32 drives, and network disks that stop responding no longer hold up Meso.
+- Fixed settings, notes, and history being overwritten when they couldn’t be read, and changes made offline losing their times when syncing.
+- Fixed lost keys and a stuck Caps Lock when remapping, and mice of the same model sharing settings.
+- Fixed images copied over a terminal or Finder not syncing, cleared clipboard history coming back, and Korean text breaking while typing.
+- Fixed screen recordings and GIFs appearing before they were complete, and scrolling screenshots not saying when they are only partial.
+- Fixed tiled windows not returning after a display is unplugged, and sound features stopping when the audio service restarts.
+- Fixed full-width digits and thousands separators being misread, and Meso staying in another language after switching back to English.
+- Fixed a crash at launch on some versions of macOS 14.
+]]></description>
+            <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.7/Meso-0.3.7-apple-silicon.tar.xz" length="36405164" type="application/octet-stream" sparkle:edSignature="MpUiSTovcjKG4drLDxJLJow1ub8lPwBVUKdpinTJBZkqW5dtxk1SlbhXVqSJJGnJhZNNtKGCgyMGPfVHyVzeAA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.7/Meso13780-13779-apple-silicon.delta" sparkle:deltaFrom="13779" length="1849946" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Oy4DCWUQEu35wfCHmvjh2cTzo5ab4tS4JfWbhi2H0N0VA4oB91E5a6YyokT41vwquzFePFcknMH8f8uNhHSzCQ=="/>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.7/Meso13780-13591-apple-silicon.delta" sparkle:deltaFrom="13591" length="14370758" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="jqWknqiWpL83R61Jx2HJl1vsuDSaSilqvTBkK3UwBPfuilTOvHmRfiZT9+GlPeZWrIsIAzKBayFHSju1U6xLAg=="/>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.7/Meso13780-13578-apple-silicon.delta" sparkle:deltaFrom="13578" length="15091178" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Jw+aa7VxHQj3KnG4K0MCxrh99RK9l0zH1EzhN2m14Agqpkyv+nEkFPCFrlWmbF8gNabUziAafcwOLTYMXQyeAg=="/>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.7/Meso13780-13501-apple-silicon.delta" sparkle:deltaFrom="13501" length="18213122" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="kjO61nG2W6bfkJegwHwtfydL5KSy3kUFVhPhhD8S3UvCf0dLNDVHTDwp/qvJqEpiRJK81V3RdU0en2/O+Xd6BQ=="/>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.7/Meso13780-13488-apple-silicon.delta" sparkle:deltaFrom="13488" length="18512102" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="uZBchI9NNc4kuPPGMvk62ZEr4yNS/J76zI9q6TFnCIB6sgd51nc0cFbcYoOhjsyOmvwMAw/o2CZfOIlXgS0nDA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>0.3.7</title>
             <pubDate>Sun, 20 Dec 2026 16:02:14 +0800</pubDate>
             <link>https://github.com/linmi/meso/releases</link>
             <sparkle:channel>beta</sparkle:channel>
@@ -63,112 +114,6 @@ This beta previews upcoming features and fixes after 0.3.6. It has had less test
                 <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.7-beta.13779/Meso13779-13501-apple-silicon.delta" sparkle:deltaFrom="13501" length="18216050" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="vCba56lXqSGVR3o9PRa0QnPOtmLt9qaeWwdbYAu8+oBhgOIu6i6Wbwsrys01zFiZlgQhS02tjv4A3GVF3XWqDA=="/>
                 <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.7-beta.13779/Meso13779-13488-apple-silicon.delta" sparkle:deltaFrom="13488" length="18511090" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="sNE3qMj69i43mVR2vYlE1uQV5reggzq0lW2dxw1Mh43jNXIj7HcuKQmhdqCQ4FGVSILrcPhttsf0vGSa+UaICQ=="/>
                 <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.7-beta.13779/Meso13779-13101-apple-silicon.delta" sparkle:deltaFrom="13101" length="31415834" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="goZUDDuRjucEafF0uQGLUNORh241k8/JHi8o9ULv5DQWerqoSBX5h+XsBCiH5xggyVYibQhlWgp4iXl7IgTbAA=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.3.7</title>
-            <pubDate>Thu, 17 Dec 2026 22:04:06 +0800</pubDate>
-            <link>https://github.com/linmi/meso/releases</link>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:minimumUpdateVersion>1154</sparkle:minimumUpdateVersion>
-            <sparkle:version>13591</sparkle:version>
-            <sparkle:shortVersionString>0.3.7</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## Meso 0.3.7 Beta
-
-This beta previews upcoming features and fixes after 0.3.6. It has had less testing than stable releases: install it only if you're happy to report what breaks.
-
-### New
-
-- **Sound EQ & Software Volume**: Added software volume takeover and a curated device EQ preset catalog.
-- **Display Brightness & Notch Materials**: Added pointer-following brightness keys with a unified Liquid Glass OSD, and added frosted and Liquid Glass materials for the Notch panel.
-- **Double-Tap Modifier Shortcuts & Remote Keyboards**: Added double-tap modifier shortcuts across all shortcut rows and virtual/remote-desktop keyboard modifier support on macOS.
-- **Feishu / Lark Directory Search**: Added hybrid Feishu/Lark directory search in Launcher for people, groups, and bots.
-- **Shelf & File Actions**: Added Shelf docking, menu bar drops, hover thumbnail previews, cleaner monochrome list icons, a shelf list, colors, shake settings, pinned actions with pre-filled answers (hold `⌥` for last used), combining images and PDFs into one PDF, text recognition in files, sorting, renaming, and automatic close after dragging out.
-- **USB Devices Topology**: Added a built-in USB Devices topology page inside *This Mac* with a planar dot-grid graph, floating per-device inspector, bottom-bar search and filter popover, hub ordering, real Mac name breadcrumbs, and USB-TTL/serial chip inspection.
-- **Shortcut Cheat Sheet & Key Hints**: Added an interactive shortcut cheat sheet with Studio wiring and surfaced Meso keyboard layers, chords, sequences, and live active layers in Key Hints.
-- **Keyboard Tap-Hold, Vial & Karabiner Import**: Added Tap-Hold modes, Vial unlock/encoder/catalog support, 2D keycap badges, Karabiner import, and hardened remap lifecycle handling.
-- **Finder Enhancements**: Added Finder cut and paste, file lock and unlock, and favorite folders support.
-- **Mouse & Trackpad Gestures**: Added right-button mouse strokes with threshold replay, rocker chords, screen-edge triggers, fullscreen display guards, pinch-zoom scroll, drag-scroll, mouse button swap, linear and per-app pointer speed curves, hover-to-focus window activation, plugin mouse DPI bridging, and Trackpad Pareto gesture recognition with a dedicated settings pane and live calibration.
-- **TouchPlay 8-bit Chiptune**: Added the 8-bit Chiptune instrument with 8-bit SFX preview pads, a live 64-point oscilloscope waveform display in Studio and the floating window, and the *8-bit Groove* demo piece.
-
-### Improved
-
-- **Meso Studio, Audio, Time & iPhone Pages**: Completed the native AppKit UI migration across Studio and plugins with RTL support, unified controls, balanced row widths, keyboard focus rings, macOS 27.3 Liquid Glass alerts, WindowServer popup shadows with continuous corners and 16pt screen-edge clearance, redesigned Audio headphones stage (orbital hover cards and cloud renders) and iPhone Studio page (centered hero, flanking cards, floating bottom bar), frosted glass toolbar pills over the extended Home backdrop, polished sidebar drag-to-reorder, decoupled Time/Calendar I/O with WAL reader borrowing and URL search indexing, lower idle memory, and a significantly smaller macOS installer.
-- **Capture & Scrolling Screenshots**: Upgraded Capture to 0.22.2 with an automatic element selection toggle (off by default), accessibility-first region snapping (with visual fallback), formula OCR and math editor, collage studio, live text selection and inline editing on pinned captures, multi-QR overlay pills, horizontal scrolling capture, sparse GIF export, watermarks, an event-driven scrolling stream with optional Auto-Scroll, unified light-capsule toolbars with live recording timer, multi-track film quick edit, and converged resident and peak memory across workers, blur, scrolling, collage, and history.
-- **Clipboard**: Added context-aware image clipboard projection for terminals and IDEs, eraser and blur image markup support, temporary clipboard pause and ignore-next-copy, shared link previews, redesigned Feishu link cards with adaptive previews and raw URL shortcuts, an indexed library for faster search and incremental updates, and cache trimming under memory pressure.
-- **Downloader**: Added direct file-vs-page routing with `FileFetch` and a *Show in Notch* toggle for download HUD progress.
-- **Permissions, Mac Thermal & Hardware**: Added Calendars and Location Hardened Runtime entitlements, adapted macOS 27.3 Protection Override permissions and tap recovery, kept the permission guide draggable without covering Settings, surfaced full Mac telemetry with menu bar popover thermal controls, shared `SensorReader`, and smoother Apple Silicon fan curves, ignored lock-screen agents in frontmost scroll exclusions, expanded Razer mouse support, improved composite mouse and Logitech K855 TKL support, and completed a five-language copy and CJK layout polish across packages and plugins.
-
-### Fixed
-
-- **macOS 14 Launch Crash**: Avoided strong-linking `libswiftCoreAudio` `CATapDescription` Swift overlay symbols that caused `DYLD Code 4` launch crashes on older macOS 14 runtimes, and locked this class of crash with build-time and static checks.
-- **Shelf, Sync, Updates & UI Stability**: Kept newly changed settings over stale earlier pushes, preserved the chosen settings winner when joining a Sync place, prevented unresponsive network disks from blocking Shelf operations or Meso, presented Sparkle update notices non-modally so update checks never stall the control server, kept bottom-bar popup menus opening above their anchors, and fixed 3D device preview re-tinting, dark silhouettes, timeline hover stacking, popover geometry, native button/undo/shortcut handling, and IME preservation on sheet clicks.
-
-### Updates
-
-- This build follows the Beta channel and updates itself to later betas.
-]]></description>
-            <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.7-beta.13591/Meso-0.3.7-beta.13591-apple-silicon.tar.xz" length="35767108" type="application/octet-stream" sparkle:edSignature="RRFz95yDW+nc8kzwPbPz7LtgyE0IyHEeLfd+betPuuSW98/2hYEbFRm+Z3Q1Z7bxSHEv+HDNlAE6UepeLs4fAA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.7-beta.13591/Meso13591-13578-apple-silicon.delta" sparkle:deltaFrom="13578" length="7086578" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="do7HI7T2nkwirXvE0j5FY1ir2j0LiuqfmvthhAcENB/az45nsZYVELh2Gx6W+AEdoBcBbiWl5//UBoEt6JnWBQ=="/>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.7-beta.13591/Meso13591-13501-apple-silicon.delta" sparkle:deltaFrom="13501" length="13204386" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="/VGHnUXKeptNCIVJSOk0p9JhvuM/Ekg9QPK0BJjYiyvfVMNRyCC+FCJ4i64cC3OsI2vtpMsEc3OVvMWe8DbXAg=="/>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.7-beta.13591/Meso13591-13488-apple-silicon.delta" sparkle:deltaFrom="13488" length="13656914" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="9NlVjyvAToZO5Bx2bVoLIeMUd7714Y5JvZpb+VwSuHnXta3dGymqXWB+fXa8smalsCMhaNjtRPbXeBt/IuxYCw=="/>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.7-beta.13591/Meso13591-13101-apple-silicon.delta" sparkle:deltaFrom="13101" length="28950818" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="qSPSVpZCT0Bx1Ec3Mcp2WTP1WJmHvUxdd7S/RkTNVxQLYr8At2qzOs9G3WizxFBjgCM90Wn7pc2cTQiN4c5UAg=="/>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.7-beta.13591/Meso13591-13078-apple-silicon.delta" sparkle:deltaFrom="13078" length="29254954" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Jd7LnY+WeYFB8SlrFIW3jI2UkaCAqbsr6RJri7O4Z7gy9r8wJHDATLTWLMH5Al3cgZYr+ZsNx48Hk7ycxk5XDQ=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.3.7</title>
-            <pubDate>Thu, 17 Dec 2026 20:08:37 +0800</pubDate>
-            <link>https://github.com/linmi/meso/releases</link>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:minimumUpdateVersion>1154</sparkle:minimumUpdateVersion>
-            <sparkle:version>13578</sparkle:version>
-            <sparkle:shortVersionString>0.3.7</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## Meso 0.3.7 Beta
-
-This beta previews upcoming features and fixes after 0.3.6. It has had less testing than stable releases: install it only if you're happy to report what breaks.
-
-### New
-
-- **Double-Tap Modifier Shortcuts**: Added double-tap modifier shortcuts across all shortcut rows.
-- **Feishu / Lark Directory Search**: Added hybrid Feishu/Lark directory search in Launcher for people, groups, and bots.
-- **Shelf & File Actions**: Added Shelf docking, menu bar drops, hover thumbnail previews, cleaner monochrome list icons, a shelf list, colors, shake settings, pinned actions with pre-filled answers (hold `⌥` for last used), combining images and PDFs into one PDF, text recognition in files, sorting, renaming, and automatic close after dragging out.
-- **USB Devices Topology**: Added a built-in USB Devices topology page inside *This Mac* with a planar dot-grid graph, floating per-device inspector, bottom-bar search and filter popover, hub ordering, real Mac name breadcrumbs, and USB-TTL/serial chip inspection.
-- **Shortcut Cheat Sheet & Key Hints**: Added an interactive shortcut cheat sheet with Studio wiring and surfaced Meso keyboard layers, chords, sequences, and live active layers in Key Hints.
-- **Keyboard Tap-Hold, Vial & Karabiner Import**: Added Tap-Hold modes, Vial unlock/encoder/catalog support, 2D keycap badges, Karabiner import, and hardened remap lifecycle handling.
-- **Finder Enhancements**: Added Finder cut and paste, file lock and unlock, and favorite folders support.
-- **Mouse & Trackpad Gestures**: Added right-button mouse strokes with threshold replay, rocker chords, screen-edge triggers, fullscreen display guards, pinch-zoom scroll, drag-scroll, mouse button swap, linear and per-app pointer speed curves, hover-to-focus window activation, plugin mouse DPI bridging, and Trackpad Pareto gesture recognition with a dedicated settings pane and live calibration.
-- **TouchPlay 8-bit Chiptune**: Added the 8-bit Chiptune instrument with 8-bit SFX preview pads, a live 64-point oscilloscope waveform display in Studio and the floating window, and the *8-bit Groove* demo piece.
-
-### Improved
-
-- **Meso Studio, Audio & iPhone Pages**: Completed the native AppKit UI migration across Studio and plugins with RTL support, unified controls, balanced row widths, keyboard focus rings, macOS 27.3 Liquid Glass alerts, WindowServer popup shadows with continuous corners and 16pt screen-edge clearance, redesigned Audio headphones stage (orbital hover cards and cloud renders) and iPhone Studio page (centered hero, flanking cards, floating bottom bar), frosted glass toolbar pills over the extended Home backdrop, sidebar drag-to-reorder, lower idle memory, and a significantly smaller macOS installer.
-- **Capture & Scrolling Screenshots**: Upgraded Capture to 0.22.1 with accessibility-first region snapping (with visual fallback), formula OCR and math editor, collage studio, live text selection and inline editing on pinned captures, multi-QR overlay pills, horizontal scrolling capture, sparse GIF export, watermarks, an event-driven scrolling stream with optional Auto-Scroll, unified light-capsule toolbars with live recording timer, multi-track film quick edit, and lower idle and peak memory.
-- **Clipboard**: Added context-aware image clipboard projection for terminals and IDEs, eraser and blur image markup support, temporary clipboard pause and ignore-next-copy, shared link previews, redesigned Feishu link cards with adaptive previews and raw URL shortcuts, an indexed library for faster search and incremental updates, and cache trimming under memory pressure.
-- **Downloader**: Added direct file-vs-page routing with `FileFetch` and a *Show in Notch* toggle for download HUD progress.
-- **Permissions, Mac Thermal & Hardware**: Added Calendars and Location Hardened Runtime entitlements, adapted macOS 27.3 Protection Override permissions and tap recovery, kept the permission guide draggable without covering Settings, added Mac menu bar popover thermal controls with shared `SensorReader` and smoother Apple Silicon fan curves, expanded Razer mouse support, improved composite mouse and Logitech K855 TKL support, and completed a five-language copy and CJK layout polish across packages and plugins.
-
-### Fixed
-
-- **macOS 14 Launch Crash**: Avoided strong-linking `libswiftCoreAudio` `CATapDescription` Swift overlay symbols that caused `DYLD Code 4` launch crashes on older macOS 14 runtimes, and locked this class of crash with build-time and static checks.
-- **Shelf, Sync, Updates & UI Stability**: Kept newly changed settings over stale earlier pushes, preserved the chosen settings winner when joining a Sync place, prevented unresponsive network disks from blocking Shelf operations or Meso, presented Sparkle update notices non-modally so update checks never stall the control server, kept bottom-bar popup menus opening above their anchors, and fixed 3D device preview re-tinting, dark silhouettes, timeline hover stacking, popover geometry, native button/undo/shortcut handling, and IME preservation on sheet clicks.
-
-### Updates
-
-- This build follows the Beta channel and updates itself to later betas.
-]]></description>
-            <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.7-beta.13578/Meso-0.3.7-beta.13578-apple-silicon.tar.xz" length="35581400" type="application/octet-stream" sparkle:edSignature="PdREM42eOX/2dAmnOnfo47XOB+R4TY94yCCdW1ACfbNFLekv2iygRGVr/AgTAjSycjKO8WEHnf3pQCD0d5+cCQ=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.7-beta.13578/Meso13578-13501-apple-silicon.delta" sparkle:deltaFrom="13501" length="12265534" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="E9bOE3pF40+xVM88HNlilG/I09owpF7OGjNPf06XQNhmn9iixXa/Bsxvx7mXA8TZXfTsBniqo+VwBnzk7B6aCw=="/>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.7-beta.13578/Meso13578-13488-apple-silicon.delta" sparkle:deltaFrom="13488" length="12707246" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="pEX3b9IDsB8qx398il8fRYdTK66WDjPkJYXprC2JZ5kF0invpA3pTLZ+Xteet6Wum6/SCVx8WYSkOmetHqtKAg=="/>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.7-beta.13578/Meso13578-13101-apple-silicon.delta" sparkle:deltaFrom="13101" length="28469074" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="/a7QJazIuZdPLRWi1jySyy2JJgbhlBVKNFv8/dI8PeIwaCrdgjB3aVlmo7VKRhH9Gg+C2ugOpR9Rs2WjxibOBA=="/>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.7-beta.13578/Meso13578-13078-apple-silicon.delta" sparkle:deltaFrom="13078" length="28746174" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="6fGcQPaCgrHWdvkmCq+rjGndbknXQk4wqOat5b0boIqfK5mGinWGJiVTqJ0dQkY0JwYpmuUCFO/XiZstr8pZDg=="/>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.7-beta.13578/Meso13578-13075-apple-silicon.delta" sparkle:deltaFrom="13075" length="28748886" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="xH76DsxWBHW83GvX4qAtdROjaKEFt0VkgKX4ctnbIu9Vl2Y3LOizuWbX7t7spoZWEAvbXoEQgr0R103F0SJvAA=="/>
             </sparkle:deltas>
         </item>
         <item>
@@ -247,36 +192,6 @@ This beta previews upcoming features and fixes after 0.3.6. It has had less test
             <sparkle:deltas>
                 <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.5/Meso12174-12160-apple-silicon.delta" sparkle:deltaFrom="12160" length="14894530" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="S+APlM/XTmabACs0fy5I8X/tCVzDa3h1/5C8bI5ZYXegwqZHztxOiXVTcb4tRvgbW9skkyIojvvXANaf8dt/AQ=="/>
                 <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.5/Meso12174-12159-apple-silicon.delta" sparkle:deltaFrom="12159" length="14894182" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="dYs3ovXd2poM7LAAjrbJQivwA72AG+i+EEPtjIYFUKYo3Eg/O0YlOKmNwtSrNREqOUovM3UFhUoDa6Wzy17fBw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.3.3</title>
-            <pubDate>Wed, 18 Nov 2026 18:38:26 +0800</pubDate>
-            <link>https://github.com/linmi/meso/releases</link>
-            <sparkle:minimumUpdateVersion>1154</sparkle:minimumUpdateVersion>
-            <sparkle:version>11574</sparkle:version>
-            <sparkle:shortVersionString>0.3.3</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## Meso 0.3.3
-
-- Keyboards and mice on a 2.4 GHz receiver are found again, and their shortcuts work.
-- Smooth scrolling, scroll direction, speed and tilt settings apply to mice again.
-- Add Device shows a receiver nothing has been heard through yet, and finds its mouse when you move it.
-- Keyboards follow the mouse to the computer that has it, not the next channel.
-- Meso says when a keyboard leaves, a controller arrives, or key and pointer handling stops. Each notice has its own switch in Settings › Devices and starts off; cable alerts now live there too.
-- Granting Input Monitoring after launch takes effect without restarting.
-- Seven crashes fixed in Meso, Studio, Notes and the CLI.
-- Shelf edits, note drafts, clipboard originals, plugin updates and settings survive interruptions and failed writes.
-- Wording polished in all five languages.
-]]></description>
-            <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.3/Meso-0.3.3-apple-silicon.tar.xz" length="31247120" type="application/octet-stream" sparkle:edSignature="4mAuP7Kdm5zEsec627ejMCMWVgjZ6zSCP1lAKbEi49LyMPxduimO0m6in1bKg8aH4mm/13/bBfdJSk6QSCuiCg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.3/Meso11574-11535-apple-silicon.delta" sparkle:deltaFrom="11535" length="13011022" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+8ytFu+zAaWpMD0GSTPBfC/ERBxVh5UtFJQsCwecKSuPZQ8G4Dk4aTwVbe131Pzp/OLAbcGBfWxihnlcWmXMBw=="/>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.3/Meso11574-11509-apple-silicon.delta" sparkle:deltaFrom="11509" length="13116278" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="DW2vVnledYNKsvJCBasF5/uweV0jXiqIC3jaX+aTOWf2qYRs7UREtoYhIqIjD4LmUlTr+6SaOg5QLFRWDXA3Dw=="/>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.3/Meso11574-11393-apple-silicon.delta" sparkle:deltaFrom="11393" length="17224946" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="2CPP+HlpqtHtymGSCmwYRwidf5nApE2FaxdZ6lmh6S9K19Q3MdPIJMf1IO0xFHT5DkoMEQ2HkJGR3LZzzbyBCA=="/>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.3/Meso11574-11391-apple-silicon.delta" sparkle:deltaFrom="11391" length="17222426" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="yDKqRq9Zb2KO+LpZ/TRy+FyJur26HjjTbVvSMpUdkTtbXN+sljJRDq9azwehvO+vWiuspP1aTI0IvFIA/zhKBw=="/>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.3/Meso11574-11383-apple-silicon.delta" sparkle:deltaFrom="11383" length="17242810" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="FqWg00ZL3QNRbrwKJgEtWJYXsb8WZm5VcohV33nf9joulA2ciyB8hTVjfVUxYgJkUdZV/pGxXqzBfSQ0cZQNAQ=="/>
             </sparkle:deltas>
         </item>
     </channel>
