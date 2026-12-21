@@ -3,6 +3,42 @@
     <channel>
         <title>Meso</title>
         <item>
+            <title>0.3.9</title>
+            <pubDate>Tue, 22 Dec 2026 04:33:14 +0800</pubDate>
+            <link>https://github.com/linmi/meso/releases</link>
+            <sparkle:minimumUpdateVersion>1154</sparkle:minimumUpdateVersion>
+            <sparkle:version>13912</sparkle:version>
+            <sparkle:shortVersionString>0.3.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## Meso 0.3.9
+
+### New
+
+- **Send Screenshots to AI Sessions**: Added an inline AI session Split-Pill and frosted session picker to the screenshot editor so captures can be delivered directly into active AI coding sessions, including Antigravity window switching and safe composer pasting.
+- **Wide-Window Home & Desk Layout**: Adapted the Home bento grid and Desk board for wide and maximized Meso Studio windows with responsive multi-column layouts.
+
+### Improved
+
+- **macOS 27.3 Shadows & Panel Polish**: Aligned popups, menus, floating bars, HUDs, and tool windows with macOS 27.3 dual-mode light and dark shadows and generous shadow margins, eliminating clipped rectangular shadows across Capture workbenches, OneSide’s drawer, Translate overlays, Shelf, and pointer hints.
+- **AppKit & CoreGraphics Consistency**: Unified backing-scale, appearance, continuous rounded-corner paths, and local event-monitor handling across Meso Studio, device views, and plugins for sharper rendering and smoother transitions.
+
+### Fixed
+
+- Fixed a thumbnail rendering crash on macOS 15 caused by unclamped rounded-rectangle paths in keyboard and device previews.
+- Fixed redundant menu bar icon redraws on macOS 27.3 Liquid Glass menu bars triggered by transient status-button appearance probes.
+- Fixed hover seams on the inline screenshot toolbar’s joined capsule buttons, and unified event-monitor teardown ordering in the Capture plugin.
+]]></description>
+            <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.9/Meso-0.3.9-apple-silicon.tar.xz" length="37134500" type="application/octet-stream" sparkle:edSignature="TzUGPIjHjzSTSbFeM1nid7PcT625MMSzOExmC4CxKmuid7xmgO8Jtgb7H/NCgbcmk0M9yvX8c28KrAfSBlntAg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.9/Meso13912-13858-apple-silicon.delta" sparkle:deltaFrom="13858" length="8063662" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="r9TUeGpQoxvTUyqZROWtQ0+UNClKTv2Z0BJUAVHMCXom/M9vWK8F5H3mLUsYnRelG6vIowoZENUMkaRu0++9AQ=="/>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.9/Meso13912-13780-apple-silicon.delta" sparkle:deltaFrom="13780" length="11230382" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="pb7gtNv18ylPFynu+TkHMY/QDQnLTKxK2q2BVWfsWro7SasLAkpK7NO2CtEuuvFlsnM0VhjL6XpL7/stN4UJAQ=="/>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.9/Meso13912-13779-apple-silicon.delta" sparkle:deltaFrom="13779" length="11229566" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Q2uCPai9qLapBgiTAGV7XfaNGgrO2eGtzX6yi8ith+j9DDyvYwGOC6KcEiwOcjyM7EblNqy3xMC1ED85CeFQCw=="/>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.9/Meso13912-13591-apple-silicon.delta" sparkle:deltaFrom="13591" length="17444166" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="74GK9cENhpI1xH0LCCQQk8FeybOmb4L06/3YDS3fD3STU84dLCsq0I30rzwpZA5JzX0Ibcdmf0DrBV+a5HTOAA=="/>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.9/Meso13912-13578-apple-silicon.delta" sparkle:deltaFrom="13578" length="18042250" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="HhxOKTw9AaGL8Lt96X2Xb5Oy+16jzCLHTjQvg7T3HMC/ZSWEmNIspY9i6eLBqvp3AcLjuH5mk6ipjJWVdqbmCg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.3.8</title>
             <pubDate>Mon, 21 Dec 2026 20:54:35 +0800</pubDate>
             <link>https://github.com/linmi/meso/releases</link>
@@ -158,46 +194,6 @@ This beta previews upcoming features and fixes after 0.3.6. It has had less test
                 <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.7-beta.13779/Meso13779-13501-apple-silicon.delta" sparkle:deltaFrom="13501" length="18216050" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="vCba56lXqSGVR3o9PRa0QnPOtmLt9qaeWwdbYAu8+oBhgOIu6i6Wbwsrys01zFiZlgQhS02tjv4A3GVF3XWqDA=="/>
                 <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.7-beta.13779/Meso13779-13488-apple-silicon.delta" sparkle:deltaFrom="13488" length="18511090" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="sNE3qMj69i43mVR2vYlE1uQV5reggzq0lW2dxw1Mh43jNXIj7HcuKQmhdqCQ4FGVSILrcPhttsf0vGSa+UaICQ=="/>
                 <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.7-beta.13779/Meso13779-13101-apple-silicon.delta" sparkle:deltaFrom="13101" length="31415834" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="goZUDDuRjucEafF0uQGLUNORh241k8/JHi8o9ULv5DQWerqoSBX5h+XsBCiH5xggyVYibQhlWgp4iXl7IgTbAA=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.3.6</title>
-            <pubDate>Mon, 07 Dec 2026 18:01:34 +0800</pubDate>
-            <link>https://github.com/linmi/meso/releases</link>
-            <sparkle:minimumUpdateVersion>1154</sparkle:minimumUpdateVersion>
-            <sparkle:version>13078</sparkle:version>
-            <sparkle:shortVersionString>0.3.6</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## Meso 0.3.6
-
-### New
-
-- **Two-Finger Window Gestures**: Redesigned trackpad window gestures across title bars, Dock icons, and the menu bar with commit-on-lift, reverse undo, hint bubbles, Super Modifier support, and configurable sensitivity.
-- **Feishu & Lark Link Preview**: Connect Feishu CLI (`lark-cli`) in Settings › Connected Services to resolve real document titles and press Space for a lightweight outline and excerpt card in Clipboard, Shelf, and Launcher.
-- **Per-Display DDC/CI Control & Protection**: Added automatic DDC/CI health tracking (settling delay, exponential backoff, and disconnect quarantine) plus a per-display manual **DDC/CI** switch on external monitors that turns off all DDC/CI traffic and falls back to software dimming when needed.
-- **Streaming Local Dictation & Redaction**: Local dictation models now stream settled text incrementally without backspace flicker, and screenshot and clipboard editors add a background-color redaction tool.
-
-### Improved
-
-- **Startup, Memory & Battery**: Faster cold launch for Meso and Meso Studio, near-zero idle wakeups and CPU usage, on-demand launch for Downloader, TouchPlay, and hardware plugins, lower memory use in Clipboard, Tabs, and Capture, and smaller downloads.
-- **Faster Freeze and Capture**: Freeze and Capture now reuses cached screen-recording permission and settings so shortcut-triggered captures freeze the screen immediately, making it easier to capture open menus.
-- **Plugin Store & Polish**: Built-in plugins display clearly as built-in, tool download errors show clean localized messages instead of raw system error text, and display resolution pickers localize `(default)` and `(native)` labels.
-
-### Fixed
-
-- Fixed Quick Notes failing to download the `anydoc` document-import tool inside the sandbox, and localized its tool description.
-- Fixed Logitech G903 and MX Anywhere 2S horizontal scroll tilt mappings failing to take effect and improved wake-up recovery.
-- Fixed Wallpaper rolling back physical displays when a virtual display rejects wallpaper updates.
-- Fixed menu bar built-in display brightness falling out of sync after hardware brightness key presses, Action Bar overflow menus clearing text selections in WeChat, Feishu recording/screenshot shortcuts, and multiple crash classes.
-]]></description>
-            <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.6/Meso-0.3.6-apple-silicon.tar.xz" length="37673048" type="application/octet-stream" sparkle:edSignature="xZDQTrnLmhpu7ERwOAbfS1oml4EBKcjMmNQuDhWhvrV1s6EYUYzBbDfe2K0Rlo3/rXrCV8XGfrPjwoMr4HbMBw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.6/Meso13078-13075-apple-silicon.delta" sparkle:deltaFrom="13075" length="3942098" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8AdHsDQi0EtWo6HXs7pohu3kafNyzRIrO4FgvuPbFC0Mf6W49Hm0jmUrSycc+4O+P1UBZRDUH3zORiFT5ympBw=="/>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.6/Meso13078-13063-apple-silicon.delta" sparkle:deltaFrom="13063" length="8723086" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="bdrRPiiP02tFJ6FNzIo0kUN07Q7Eeufy7K3F8F2ZK7PKrnW5gYSvxGbrB/S0kdNUgdzmk8NiPJEbl2id1Hu1Aw=="/>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.6/Meso13078-12759-apple-silicon.delta" sparkle:deltaFrom="12759" length="24300714" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Y5D17D8A/KLBSRaqxw2L8v3aP+VwEJka4nSftwwox+bCPfmRIfsLkyAJ78H9u0HbNiSCEvhBdDoqtDqAQ9U2Bg=="/>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.6/Meso13078-12755-apple-silicon.delta" sparkle:deltaFrom="12755" length="24583162" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="liAJsf6StpbmPuDRzIUZuWa+T1tFpH6BB/Guhd8JJXY/bWiUFcjZF6UE5RFQhY9MAfiqUocte5DKgQTHbd0vCQ=="/>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.6/Meso13078-12675-apple-silicon.delta" sparkle:deltaFrom="12675" length="29384606" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="DZeMDfTq9wUI2hBBF9TqCTAVlxCElHAVGZ4cS7HXVpWBnop1MS+Et6gQxh3fJDmob6EkyyfVzgHh8FME89pnDA=="/>
             </sparkle:deltas>
         </item>
     </channel>
