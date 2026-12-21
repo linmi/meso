@@ -3,6 +3,50 @@
     <channel>
         <title>Meso</title>
         <item>
+            <title>0.3.8</title>
+            <pubDate>Mon, 21 Dec 2026 20:54:35 +0800</pubDate>
+            <link>https://github.com/linmi/meso/releases</link>
+            <sparkle:minimumUpdateVersion>1154</sparkle:minimumUpdateVersion>
+            <sparkle:version>13858</sparkle:version>
+            <sparkle:shortVersionString>0.3.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## Meso 0.3.8
+
+### New
+
+- **Collage Studio**: Redesigned the screenshot collage workbench with a three-column layout, flexible grid and strip arrangements, custom spacing and alignment, and live previews.
+- **ClearBar Plugin**: Added the ClearBar plugin in the Plugin Store to hide system menu bar indicators, recreate the native Live Activity capsule and Liquid Glass popover on macOS 27.3, and display exact untrusted-app badges with one-click trust actions.
+- **AI Integration Settings & CLI**: Added a dedicated *Settings › AI Integration* pane with unified bundled agent skills, and expanded Meso’s CLI with display/workspace commands and MCP parity while allowing Meso’s own CLI by default.
+
+### Improved
+
+- **Capture & Markup**: Unified adjustable area selection with the inline screenshot editor (eliminating first-shot transition flashes), compacted the inline toolbar with overflow menus while keeping Pin on the bar, and added an 8-style visual arrow picker with curved arrows across screenshot and clipboard markup.
+- **Settings, Sidebar & Plugins**: Moved the main switch of tabbed plugin settings to the top right of the window, displayed plugin app lists as full-width chips with live suggestions and readable names for uninstalled apps, hosted plugin view actions in the Studio toolbar, and folded disconnected sidebar devices when more than five are listed.
+- **Welcome & Permissions**: Redesigned the permissions overview with a privacy shield and switchable device channels, and kept Meso Studio open across permission restarts.
+- **Dialogs**: Aligned in-app dialogs with macOS system sheets, dimming the window behind a dialog and handling underlying window buttons consistently.
+
+### Fixed
+
+- Fixed dictation and snippets breaking up text you’re still composing with a Chinese or Japanese input method. Dictated words are kept for you to copy, and a snippet tells you it wasn’t inserted.
+- Fixed notes losing text you’re still composing when they’re changed by sync or in the library.
+- Fixed letters typed in a screenshot’s watermark text switching editor tools, and Esc closing the editor instead of the watermark options.
+- Fixed Esc closing OneSide while you type Korean in its search field. It now clears the search.
+- Fixed Home sometimes showing the wrong Siri Remote generation for a moment when Meso Studio opens.
+- Fixed typing or switching languages stalling while you search Settings, and faint icons showing over the results.
+- Fixed a device renamed in Meso Studio’s sidebar keeping its old name elsewhere, such as in the menu bar, sound outputs, ports, displays, controllers, and Usage.
+- Fixed the last minutes of Mac usage stats being missed when quitting, and fixed iPhone monitoring teardown while waiting for a poll reply.
+]]></description>
+            <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.8/Meso-0.3.8-apple-silicon.tar.xz" length="37030796" type="application/octet-stream" sparkle:edSignature="22G/qSs+DlcvIzJkkp0BvvhdIGXId84jURxGfoBN0lEHWSf+Lez9BxnVFfZ5yGKFF2TjYDUav6JId0ugmia4AQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.8/Meso13858-13780-apple-silicon.delta" sparkle:deltaFrom="13780" length="9521894" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="N8/+Jet749i+rXXtUdV6RFtMy2JogCX5mnZpIufHW2/uMhCm8z1TvrXfFIoY1AshXmWoXLG3iod+BGqX0H8PDg=="/>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.8/Meso13858-13779-apple-silicon.delta" sparkle:deltaFrom="13779" length="9552146" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="5vD/h9qHIHrT0UFRm46FoDIQNVPdvvt2HcHRvTMq7aacefkD9oCG4NB+mtbJBwzc8tbND3lbAq5CCxpWFSJ9Bw=="/>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.8/Meso13858-13591-apple-silicon.delta" sparkle:deltaFrom="13591" length="16244482" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="3bPdzKyMZh7b1KAArkeUoaXLabz+Kl82dO+DcAW8ATQ71X7Rf4HgfM7GB4oLiR83dcK7Rba6sQ9u0mdKOI7EBQ=="/>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.8/Meso13858-13578-apple-silicon.delta" sparkle:deltaFrom="13578" length="16844050" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="1q1IL83ilMhhRmS8H34xmlhxwyAmGvjRa/zhs7xbJ0HZX5kz6kxf9iwpziSuJ16Fc5LSRLQuPLL/lN8dAWO0Bw=="/>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.8/Meso13858-13501-apple-silicon.delta" sparkle:deltaFrom="13501" length="19638186" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="JJX9rpDKJfSDK2as1EYvp+b0p4oROmmbNglVAmEokbRarm+0LA43/OtVMkrE2g2e/70NJ8FxTIRhUt4juFYKDg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.3.7</title>
             <pubDate>Sun, 20 Dec 2026 16:51:20 +0800</pubDate>
             <link>https://github.com/linmi/meso/releases</link>
@@ -154,44 +198,6 @@ This beta previews upcoming features and fixes after 0.3.6. It has had less test
                 <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.6/Meso13078-12759-apple-silicon.delta" sparkle:deltaFrom="12759" length="24300714" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Y5D17D8A/KLBSRaqxw2L8v3aP+VwEJka4nSftwwox+bCPfmRIfsLkyAJ78H9u0HbNiSCEvhBdDoqtDqAQ9U2Bg=="/>
                 <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.6/Meso13078-12755-apple-silicon.delta" sparkle:deltaFrom="12755" length="24583162" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="liAJsf6StpbmPuDRzIUZuWa+T1tFpH6BB/Guhd8JJXY/bWiUFcjZF6UE5RFQhY9MAfiqUocte5DKgQTHbd0vCQ=="/>
                 <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.6/Meso13078-12675-apple-silicon.delta" sparkle:deltaFrom="12675" length="29384606" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="DZeMDfTq9wUI2hBBF9TqCTAVlxCElHAVGZ4cS7HXVpWBnop1MS+Et6gQxh3fJDmob6EkyyfVzgHh8FME89pnDA=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.3.5</title>
-            <pubDate>Fri, 27 Nov 2026 18:45:04 +0800</pubDate>
-            <link>https://github.com/linmi/meso/releases</link>
-            <sparkle:minimumUpdateVersion>1154</sparkle:minimumUpdateVersion>
-            <sparkle:version>12174</sparkle:version>
-            <sparkle:shortVersionString>0.3.5</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## Meso 0.3.5
-
-### New
-
-- **Tabs & TouchPlay plugins**: Added the screen-edge **Tabs** drawer uniting browser tabs, app windows, AI chats, projects, categories, and URL deduplication, plus **TouchPlay** for multi-touch trackpad instruments, **Compression**, document-to-Markdown conversion, and individual switches for tool plugins installed straight from the store using packages carried inside Meso.app.
-- **Image Translation & local models**: Translate screen selections, windows, or images in place with bilingual hover cards and optional complex-layout analysis; added on-device writing, translation, and transcription models downloaded on demand, alongside new cloud and on-device providers.
-- **Teleprompter & recording upgrades**: Added a capture-invisible Teleprompter with voice sync, notch mode, and SRT export, plus recording resolution and FPS caps, custom cursor skins, pause power saving, a 12-color presentation pen, and an adjustable magnifier.
-- **Notch HUD & Translucent look**: Added a modular Notch HUD across displays for Now Playing, Calendar with meeting join, notices, batteries, and quick actions, and a new Translucent window style across Meso, Studio, and plugin windows.
-- **Devices, Voice & Feedback**: Added Virtual Keyboard mode supporting password fields and shared held modifiers across keyboards, VIA/Vial keymap editing, MX Master 4 force sensing and haptics, trackpad curves and gestures, interactive 3D device views, voice rewrite over selected text with Dictation History, in-app Feedback, and Feature Usage stats.
-
-### Improved
-
-- **Quick Notes, Clipboard & Launcher**: Upgraded Quick Notes to a block editor with document import and Connected Services; added Space preview and in-place editing in Clipboard; refined Launcher IME handling, scrolling, and matching.
-- **Speed & efficiency**: Faster Meso, Studio, and CLI startup with lower memory use through layered frameworks, GPU-accelerated recording export, and smoother high-refresh scrolling with a live Scroll Monitor.
-- **Controls & clarity**: Clearer error feedback when actions, plugins, or device writes fail, drag-to-reorder lists, faster Studio page switching, and no stray Dock bounce.
-
-### Fixed
-
-- Fixed system audio muted during dictation not restoring after a restart, and clarified paused remaps while Secure Input is active.
-- Fixed inverted mouse scroll direction resetting when Smooth scrolling is off, MX Master 4 haptics muting after wake, and high-refresh scroll glide glitches.
-- Fixed Clipboard preview stealing keyboard focus and crashes when previewing pictures or files.
-- Fixed cloud sync edge cases on interrupted or unreadable writes, Settings losing scroll position on subpage return, and multiple UI and refresh races.
-]]></description>
-            <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.5/Meso-0.3.5-apple-silicon.tar.xz" length="40506956" type="application/octet-stream" sparkle:edSignature="FncaNPCZr7CeEb53t8gYmqbz8QHiuZoCSGm+MKirAounKHnYNzBrelG7iH8yh08PlG2AwSaryHtjYzwJoirOAA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.5/Meso12174-12160-apple-silicon.delta" sparkle:deltaFrom="12160" length="14894530" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="S+APlM/XTmabACs0fy5I8X/tCVzDa3h1/5C8bI5ZYXegwqZHztxOiXVTcb4tRvgbW9skkyIojvvXANaf8dt/AQ=="/>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.5/Meso12174-12159-apple-silicon.delta" sparkle:deltaFrom="12159" length="14894182" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="dYs3ovXd2poM7LAAjrbJQivwA72AG+i+EEPtjIYFUKYo3Eg/O0YlOKmNwtSrNREqOUovM3UFhUoDa6Wzy17fBw=="/>
             </sparkle:deltas>
         </item>
     </channel>
