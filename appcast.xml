@@ -218,11 +218,11 @@ Requires macOS 14 or later. Ports, cables and displays need a Mac with Apple sil
         </item>
         <item>
             <title>0.3.10</title>
-            <pubDate>Tue, 29 Dec 2026 00:20:52 +0800</pubDate>
+            <pubDate>Tue, 29 Dec 2026 02:46:50 +0800</pubDate>
             <link>https://github.com/linmi/meso/releases</link>
             <sparkle:channel>beta</sparkle:channel>
             <sparkle:minimumUpdateVersion>1154</sparkle:minimumUpdateVersion>
-            <sparkle:version>14756</sparkle:version>
+            <sparkle:version>14760</sparkle:version>
             <sparkle:shortVersionString>0.3.10</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
@@ -252,7 +252,7 @@ This beta previews what’s coming in 0.3.10. It has had less testing than stabl
 
 ### Improved
 
-- **Capture**: After you select an area, a toolbar now appears next to it so you can mark up the screenshot first. Press Return to finish. Scrolling captures and captures of all screens open in the editor. To finish right away as before, set After Taking a Screenshot to Finish Directly in Screenshots settings. If you already chose an option, it stays.
+- **Capture**: As soon as you select an area, a toolbar now appears next to it so you can mark up the screenshot first. Press Return to finish. Scrolling captures and captures of all screens open in the editor. To finish right away as before, set After Taking a Screenshot to Finish Directly in Screenshots settings. If you already chose an option, it stays.
 - Launcher now uses the glass style by default, and its height follows what it shows.
 - **Capture**: Your screens stay at full brightness when you start a capture. Only the display you select on dims, and it fades in and out. The pointer turns into a crosshair as soon as you can select. Memory used by large screenshots is released when you’re done with them, and a recording with click effects turned on saves faster when it has no clicks.
 - **Controllers**: The DualSense, DualShock 4, Xbox and Switch Pro controllers have new, realistic pictures, and their labels no longer run across other buttons. A DualSense is shown in its own color when Meso can read it, and you can change the color under Sticks and More.
@@ -295,6 +295,8 @@ This beta previews what’s coming in 0.3.10. It has had less testing than stabl
 - Fixed scrolling captures joining pages wrongly, without saying so, after a quick flick.
 - Fixed click effects missing from recordings, and the pointer jumping, when nothing else on the screen was moving.
 - Fixed black corners in recordings of a single window.
+- Fixed a screenshot and its frame shaking against each other when you move or resize the selected area.
+- Fixed the corner you start from jumping while you select an area near the edge of a window.
 - Fixed button names being cut short in the recording editor and the formula window.
 - Fixed USB 2.0 accessories such as security keys being shown as blocked by macOS accessory security while they were working.
 - Fixed the Conversions page refusing every file you dropped on it or chose.
@@ -326,13 +328,13 @@ This beta previews what’s coming in 0.3.10. It has had less testing than stabl
 
 - This build follows the Beta channel and updates itself to later betas.
 ]]></description>
-            <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14756/Meso-0.3.10-beta.14756-apple-silicon.tar.xz" length="41018100" type="application/octet-stream" sparkle:edSignature="zMl3+ObdlaKpcDdOZ3LohXEkgH9kv3FXKLyESWGTQH1gd/UHbbI6NMfqRCwgLYzGj6YmMtCMYbAqlnVOJ8CbAw=="/>
+            <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14760/Meso-0.3.10-beta.14760-apple-silicon.tar.xz" length="41024968" type="application/octet-stream" sparkle:edSignature="ESZ4EWF2TzoE9g05rdGq8PzjfCYysGkihuXp2vJzDCwICKwpQw6mfA3tMTWeLT6SuyyyhJ/Mc1qt6IatWelcAg=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14756/Meso14756-14701-apple-silicon.delta" sparkle:deltaFrom="14701" length="11974406" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="pxBkb4wIXM5w0KFZq/4IXZBPpuK+D1bICDJI/6rDfuuPF7CKm6m8l6jiJpNFuV+UsmQK++Q8XuNU4bBOL88YDA=="/>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14756/Meso14756-14696-apple-silicon.delta" sparkle:deltaFrom="14696" length="12049910" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="G93oxQk8E5WEd68OmenhW/JevDxcjT/uyO/2gjPZcEYci3FFoIq7g4ZrMPcUdjDAwUT+lHGgXi/oFLeqoNXkBw=="/>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14756/Meso14756-13912-apple-silicon.delta" sparkle:deltaFrom="13912" length="30482230" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Y0BGJWMjsoa2geVxaR4f8yLtQz4aAsjBs7PZm5BbgqiVzB6zmc55GJmSE2E2m8fz0jdGxGJpPpSJn0Xh+3rMAg=="/>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14756/Meso14756-13858-apple-silicon.delta" sparkle:deltaFrom="13858" length="30941986" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="69m0wKYcqoiV7yb0wJr0GxOJuViR2VWw2ykHjFkM/5pwCPk1HLmq2ci/CNBQVqfwH2IeTFOadszaAmgbYijYAA=="/>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14756/Meso14756-13780-apple-silicon.delta" sparkle:deltaFrom="13780" length="31562486" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="dJ/0hWno2FAMmSPf/TbDqAd8pBntWVl0A63bFJH1FRm9B+zpXUfKgT19Xhz3Ox8wK+xJu4BhO3tgxawe8HHlDA=="/>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14760/Meso14760-14756-apple-silicon.delta" sparkle:deltaFrom="14756" length="944354" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+0fVAF9YbM3J+9yeSHJDK2+PYqSrqQM8No02jj3WxQvyqbmTr2iDjv3px3xZ9HvAwq5T8zrZFn0koq4Ud7T0Dg=="/>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14760/Meso14760-14701-apple-silicon.delta" sparkle:deltaFrom="14701" length="12001550" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="56+6yy93tr6EiYAE09yxkmnhOch5G37RFgOqmORREDLamh9Bog+hoFEOsETTBpJHFfcCZW0sqGe6ZwAsRRLCCQ=="/>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14760/Meso14760-14696-apple-silicon.delta" sparkle:deltaFrom="14696" length="12069370" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="4IAqSlxU6Tu3ybl77B0G2wbN1WdUOMNy1c+v7XjwW9gCNA2N4un2f+pRpMYsPKqu9dZMN/o5VPjvkYmEZEJnCw=="/>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14760/Meso14760-13912-apple-silicon.delta" sparkle:deltaFrom="13912" length="30488058" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="xmUr6j2Pgy5RaU23y6AIeVya8mvFHZ8VrF/axrX0Lsc1oR9JBXi0ve8QafRv8Kdkdea8qI6viW3nmIKv/r9RAA=="/>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14760/Meso14760-13858-apple-silicon.delta" sparkle:deltaFrom="13858" length="30968902" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="coZMl6Flu5wz9zDBh7tufDsNjbD02LCQ5C6E2PD3NVLnD1//3htT3lpj0Zcsg2kgMB8C7qFmB4iZEKjQTBB4CA=="/>
             </sparkle:deltas>
         </item>
     </channel>
