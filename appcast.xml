@@ -218,11 +218,11 @@ Requires macOS 14 or later. Ports, cables and displays need a Mac with Apple sil
         </item>
         <item>
             <title>0.3.10</title>
-            <pubDate>Tue, 29 Dec 2026 02:46:50 +0800</pubDate>
+            <pubDate>Tue, 29 Dec 2026 13:32:13 +0800</pubDate>
             <link>https://github.com/linmi/meso/releases</link>
             <sparkle:channel>beta</sparkle:channel>
             <sparkle:minimumUpdateVersion>1154</sparkle:minimumUpdateVersion>
-            <sparkle:version>14760</sparkle:version>
+            <sparkle:version>14782</sparkle:version>
             <sparkle:shortVersionString>0.3.10</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
@@ -280,7 +280,7 @@ This beta previews what’s coming in 0.3.10. It has had less testing than stabl
 - Removing a dictation, snippet, translation, or upload record can now be undone with Undo or ⌘Z shortly after.
 - **Capture**: Change the area while you mark up a screenshot: type a size, choose a ratio, draw it again on any display, or press Space to choose a window. If you adjust an area before you confirm it, the screenshot is finished right away, and Edit lets you mark it up first. The menus of preview cards and pinned pictures can translate an image, extract a table or formula, and send it to an AI chat.
 - **Clipboard**: ⌘1–⌘9 now paste the cards you can see, starting from the first one in view.
-- **Shelf**: Preview a long text in full, and ⌘-click to select several items.
+- **Shelf**: What’s on the shelf now appears as a small stack with its name and size, and each shelf stays expanded or collapsed as you left it. Expand it to see a list with thumbnails and sizes, and to copy the items, send them with AirDrop, or run an action. You can also preview a long text in full, and ⌘-click to select several items.
 - **Lists**: Lists you can search now also match pinyin, and ⌃N and ⌃P move through them like the arrow keys.
 - **Strokes**: Record new strokes on the mouse page too, and turn strokes off in a single app.
 - **Disks and Kindle**: If a drive or Kindle can’t be ejected, Meso says which app is using it and offers Force Eject. Sending books to an e-reader can be stopped and tried again.
@@ -297,6 +297,11 @@ This beta previews what’s coming in 0.3.10. It has had less testing than stabl
 - Fixed black corners in recordings of a single window.
 - Fixed a screenshot and its frame shaking against each other when you move or resize the selected area.
 - Fixed the corner you start from jumping while you select an area near the edge of a window.
+- Fixed a Return or Esc key you keep holding also finishing or discarding a screenshot, closing several preview cards one after another, or pasting from the clipboard after you mark up a picture.
+- Fixed the recording bar, camera, and keys shown while recording covering a screenshot you’re marking up.
+- Fixed a click sometimes capturing the whole window, or nothing, instead of the highlighted part.
+- Fixed the microphone sometimes staying on after you closed the teleprompter.
+- Fixed preview cards sometimes not closing by themselves after you swiped one away.
 - Fixed button names being cut short in the recording editor and the formula window.
 - Fixed USB 2.0 accessories such as security keys being shown as blocked by macOS accessory security while they were working.
 - Fixed the Conversions page refusing every file you dropped on it or chose.
@@ -320,6 +325,8 @@ This beta previews what’s coming in 0.3.10. It has had less testing than stabl
 - Fixed a failed restore not being reported, and being tried again over newer data.
 - Fixed website sign-ins of plugins being left behind after you removed the plugin or erased all data.
 - Fixed free space being counted more than once when several volumes share the same disk.
+- Fixed a drive showing a failed speed test or capacity check from before it was unplugged, or results from another drive used in the same port.
+- Fixed file transfers from iPhone waiting up to 30 seconds to continue after your Mac was back.
 - Fixed the Batteries tile leaving out some devices, including ones asleep with a low battery.
 - Fixed failed automatic iPhone backups not being reported.
 - Fixed Clean Mode not saying why it couldn’t start from a recipe or shortcut.
@@ -328,13 +335,13 @@ This beta previews what’s coming in 0.3.10. It has had less testing than stabl
 
 - This build follows the Beta channel and updates itself to later betas.
 ]]></description>
-            <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14760/Meso-0.3.10-beta.14760-apple-silicon.tar.xz" length="41024968" type="application/octet-stream" sparkle:edSignature="ESZ4EWF2TzoE9g05rdGq8PzjfCYysGkihuXp2vJzDCwICKwpQw6mfA3tMTWeLT6SuyyyhJ/Mc1qt6IatWelcAg=="/>
+            <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14782/Meso-0.3.10-beta.14782-apple-silicon.tar.xz" length="41068396" type="application/octet-stream" sparkle:edSignature="xlb6p5Cq6vpLJnti8Vf3B1Y9XtGdK4yFwm9POkccdSvngZcxeyLBMyEK9i95An2zdFz5nopi534ht0zQMjY1Cg=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14760/Meso14760-14756-apple-silicon.delta" sparkle:deltaFrom="14756" length="944354" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+0fVAF9YbM3J+9yeSHJDK2+PYqSrqQM8No02jj3WxQvyqbmTr2iDjv3px3xZ9HvAwq5T8zrZFn0koq4Ud7T0Dg=="/>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14760/Meso14760-14701-apple-silicon.delta" sparkle:deltaFrom="14701" length="12001550" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="56+6yy93tr6EiYAE09yxkmnhOch5G37RFgOqmORREDLamh9Bog+hoFEOsETTBpJHFfcCZW0sqGe6ZwAsRRLCCQ=="/>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14760/Meso14760-14696-apple-silicon.delta" sparkle:deltaFrom="14696" length="12069370" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="4IAqSlxU6Tu3ybl77B0G2wbN1WdUOMNy1c+v7XjwW9gCNA2N4un2f+pRpMYsPKqu9dZMN/o5VPjvkYmEZEJnCw=="/>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14760/Meso14760-13912-apple-silicon.delta" sparkle:deltaFrom="13912" length="30488058" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="xmUr6j2Pgy5RaU23y6AIeVya8mvFHZ8VrF/axrX0Lsc1oR9JBXi0ve8QafRv8Kdkdea8qI6viW3nmIKv/r9RAA=="/>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14760/Meso14760-13858-apple-silicon.delta" sparkle:deltaFrom="13858" length="30968902" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="coZMl6Flu5wz9zDBh7tufDsNjbD02LCQ5C6E2PD3NVLnD1//3htT3lpj0Zcsg2kgMB8C7qFmB4iZEKjQTBB4CA=="/>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14782/Meso14782-14760-apple-silicon.delta" sparkle:deltaFrom="14760" length="6152706" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="3Po6MMu+Xw+tknzXGvNu04bMP6aJXv2XNcreaxSb6ZbJP8NFusAlpHPO+cOCU/hxP5Tt4gU8Jtb3zHxdJUmkCw=="/>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14782/Meso14782-14756-apple-silicon.delta" sparkle:deltaFrom="14756" length="6208986" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="S1sA8tcSPVDziKO/1Meipcn65r5ZkK+6lbRZfJ5KIuJ5hSQN3nz+5sS+6JqfBzQOlFxfOArjpQpIIRFt0UE6AQ=="/>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14782/Meso14782-14701-apple-silicon.delta" sparkle:deltaFrom="14701" length="12367958" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="dOf4cedVwTlux09sWPMH3n3bQoneZWaF0H+E+BswiDZHsV0HodJ447PrtBgY2RevUuBx/cUMtrTHPi2d7TkABg=="/>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14782/Meso14782-14696-apple-silicon.delta" sparkle:deltaFrom="14696" length="12416166" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="lLbzDtsclCAIW9YN3YhzCrqCgvQ1+ORYFWciVjjnfs8MwZzRCBw+V5VlwMc8SnBKvyq5Q9Bv9nnimr4GZ/PRAQ=="/>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14782/Meso14782-13912-apple-silicon.delta" sparkle:deltaFrom="13912" length="30653034" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="HoEGugK0MFbpGNZL4bN0/99/G2BfOjsgAD4ED1R5P9iSKemEsQEFAABb6c0M5DxU1OoOIL0j7KbgsOMGxxYNCA=="/>
             </sparkle:deltas>
         </item>
     </channel>
