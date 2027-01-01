@@ -218,11 +218,11 @@ Requires macOS 14 or later. Ports, cables and displays need a Mac with Apple sil
         </item>
         <item>
             <title>0.3.10</title>
-            <pubDate>Fri, 01 Jan 2027 19:07:26 +0800</pubDate>
+            <pubDate>Fri, 01 Jan 2027 21:45:04 +0800</pubDate>
             <link>https://github.com/linmi/meso/releases</link>
             <sparkle:channel>beta</sparkle:channel>
             <sparkle:minimumUpdateVersion>1154</sparkle:minimumUpdateVersion>
-            <sparkle:version>14821</sparkle:version>
+            <sparkle:version>14823</sparkle:version>
             <sparkle:shortVersionString>0.3.10</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
@@ -345,13 +345,13 @@ This beta previews what’s coming in 0.3.10. It has had less testing than stabl
 
 - This build follows the Beta channel and updates itself to later betas.
 ]]></description>
-            <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14821/Meso-0.3.10-beta.14821-apple-silicon.tar.xz" length="41446228" type="application/octet-stream" sparkle:edSignature="Hs/FEHEeLyd8nRZxfVZO0sHuqC2Y49t3O0ffN4KNnqWTbhzBrZ70xPfSUY6B+dm6JTvDEUuyRp0hIZfp1YkgDQ=="/>
+            <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14823/Meso-0.3.10-beta.14823-apple-silicon.tar.xz" length="41086032" type="application/octet-stream" sparkle:edSignature="SPoM83Y5/5JhV9+B+fhVApZIWjGbYfasuoOZDBrhvCpj032WncDy0JumLUrvfjMGBX23yJCVvBSCypvqFlz8Cg=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14821/Meso14821-14782-apple-silicon.delta" sparkle:deltaFrom="14782" length="9471278" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="NGWIY+SGYzyIb0/UkYWwSPsYWbhTXHoH5960HKaeqq832jxIsaxrOW8nS9xpBSZ9rU+ttXsElY0baF38uU62CQ=="/>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14821/Meso14821-14760-apple-silicon.delta" sparkle:deltaFrom="14760" length="9941490" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="rYJDIxSuHbTv599FaaWMfVi1zjn5hvKHnRE5HnXOUOFZmo9WDAvSyPi2alZEPbRmpkMMCACH+ntK5jIqBiKnBA=="/>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14821/Meso14821-14756-apple-silicon.delta" sparkle:deltaFrom="14756" length="9984026" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wm14uWj/mG18qdwN5OmjfnEublAfkxyZK6jSBWbeps6JSiQLgNeKhCXRtpRiNy5lReSSSQ8mHkMldw0E3MoxBw=="/>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14821/Meso14821-14701-apple-silicon.delta" sparkle:deltaFrom="14701" length="14094198" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="QhyDDavcjw0aHvxuwYdKAG7liUMpLjPLPIM0S/oFQnK76TODVos+Z0wm1GwVipVvdmvmyuTxdQ8wT1a6WARDBg=="/>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14821/Meso14821-14696-apple-silicon.delta" sparkle:deltaFrom="14696" length="14130358" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="XIvrXc00etXE1gw22tpbwNzNrskbC1ncnZJs8okFdUI5hpGfc6XtoWl7nP6O0mC3E20mslBoFt0tSp+Nj1ItBA=="/>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14823/Meso14823-14821-apple-silicon.delta" sparkle:deltaFrom="14821" length="7179254" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="fnOwAQ0/7wPUqH+cp9hdvy/YrsDD5K8+rCRfUDjcBdft6bNO/94pkNP7A5DDYm2c1nNkNo89VMnHvuXoum7gBw=="/>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14823/Meso14823-14782-apple-silicon.delta" sparkle:deltaFrom="14782" length="12213938" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="31MKfzDduqxbKzfCn0Awe1XGCqqoUPM8qY7Mvy6tNtgPb5RznUwPgESXdH23QTP/8mBtBAMCcnseGLKR/Z34Dw=="/>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14823/Meso14823-14760-apple-silicon.delta" sparkle:deltaFrom="14760" length="12689206" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="N5U0tnr8pnVpmEKVIaJUBX5vT2HYCB8kX5J5jT66kqBSWy6PkGjNuMi1nVjhcX8L3WVhKhMaeC6jLjV31/obBQ=="/>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14823/Meso14823-14756-apple-silicon.delta" sparkle:deltaFrom="14756" length="12730546" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ORhm28zPQLGIAwT6iOmU9dwIc7cmAzdFjaP2+vCEsx4kBnpemWtIN08eEylX3tgKSEECjn49BvoYT+8zLXX7CQ=="/>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14823/Meso14823-14701-apple-silicon.delta" sparkle:deltaFrom="14701" length="16307282" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="1k4B2gEpp2hYuX5hPH0w960OVB/w4BFjbYrTS1bXGmmCuPKQbK/6YmrKWUTz3NxQBxq7KOfRMDZHcpsmPXEFCA=="/>
             </sparkle:deltas>
         </item>
     </channel>

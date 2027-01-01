@@ -4,6 +4,144 @@
         <title>Meso</title>
         <item>
             <title>0.3.10</title>
+            <pubDate>Fri, 01 Jan 2027 21:45:04 +0800</pubDate>
+            <link>https://github.com/linmi/meso/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:minimumUpdateVersion>1154</sparkle:minimumUpdateVersion>
+            <sparkle:version>14823</sparkle:version>
+            <sparkle:shortVersionString>0.3.10</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## Meso 0.3.10 Beta
+
+This beta previews what’s coming in 0.3.10. It has had less testing than stable releases: install it only if you’re happy to report what breaks.
+
+### New
+
+- **New Launcher First Screen**: Pinned items are now cards, and the ones that turn something on or off, such as Prevent Sleep and Dark Mode, show their current state. Widgets above them show your calendar, what’s playing, battery levels, and recent notices.
+- **Search Field Only**: Launcher can open as a single search field that expands as you type. Choose it in Launcher settings.
+- **Conversion Cards**: Type an amount such as “100 usd” or “8 mile” to convert it without naming a target. Swap the two sides, copy other currencies or units, and see 90 days of exchange rates.
+- **Color Cards**: Type a color to see its HEX, RGB, HSL, and OKLCH values, contrast with black and white text, shades, and matching colors.
+- **Launcher Finds More**: Type part of a name to find open windows and browser tabs, files you used recently, pages and options in System Settings, and menu commands of the app in front. You can also type what to do, such as “quit safari”. File searches now match the middle of a name, and type:, size:, and modified: narrow them.
+- **Notch While Closed**: The closed notch can show the cover and title of what’s playing, and the level when you press the volume or brightness keys. On a display without a notch, these appear in the menu bar. Turn them on in Notch settings.
+- **Time Goals and Break Reminders**: Set how long to spend each day, at least or at most, on a project, a kind of work, or everything. The Time page shows your progress, and Meso notifies you when you reach a goal or limit. In Time settings, you can also turn on a reminder to take a break. Recipes can start when a goal is reached or you’ve worked for a while without a break, and can check whether you’re in a meeting or away.
+- **Projects by Month, Quarter, and Year**: The Projects view in Time can now show a month, a quarter, or a year, as well as a day or 7 days. Exports can cover this quarter, last quarter, or last year.
+- **Capture History**: Captures are now laid out by day in their own shapes, and one you open fills the page, with the text in it beside it. Move through them with the arrow keys or the thumbnails below. Filter by kind or app, and select several to copy, remove, or combine. Removing no longer asks first, and you can undo it.
+- **Recording Editor**: The editor for screen recordings is redesigned. Cut out the middle of a recording, speed up parts of it, add zooms and move them where you want, and give each part its own camera layout. Advanced shows every setting beside the picture, including the pointer’s look, volume, and background noise. To edit as soon as you stop recording, choose Advanced from the menu next to the record button.
+- **Captions**: The recording editor can add captions, from your teleprompter script or the transcription service you set up. Correct them, show them in the video, or export them as an SRT file. If the service gives the time of each word, you can select words to cut them from the video, or cut all pauses or filler words at once.
+- **Send to AI Chat**: Paste selected text from the Action Bar, or items from clipboard history, into a chat in Claude, Codex, Antigravity, or Grok Build (formerly Cursor). Nothing is sent for you. It’s off for the clipboard until you turn it on in Clipboard settings. The Action Bar, clipboard, and screenshots each have a setting for how many chats to list, and the last one you sent to comes first. ⌘-click the Action Bar’s button, or give “Send Selection to Latest AI Chat” a shortcut, to skip the list; in the clipboard, press ⌘S. Choose an instruction such as “Explain this.” to send it along with the content; edit the list in Action Bar settings. Screenshots no longer show a message once they’re pasted; you can turn it back on in Screenshots settings.
+- **Feature Tour**: See what your devices and Meso’s tools can do together, then try capture, the clipboard, Shelf, and translation step by step. The tour opens once after first-time setup, and you can open it anytime in Settings › About.
+- **Manage Apps**: On This Mac, open Apps under Activity to see how much memory each app uses and which have gone unused for a while, turn off what runs in the background, update apps, and uninstall them with the files they leave behind. You can also save the license keys of apps you bought in the Keychain and find them later. Meso only reminds you by default. It doesn’t quit or update an app unless you ask or turn that on.
+- **Window Layouts**: Save where your windows are as a layout, then bring it back with a shortcut or automatically when the same displays are connected. In Windows settings, you can also choose the sizes a window goes through when you tile it again, add your own sizes, and set apps to always float.
+- **Archives**: Open an archive with Meso to expand it next to the original. ZIP and 7z archives with a password are supported, and you can choose to expand only some items. You can also compress files into a ZIP with a password, or check archives for damage.
+- **Quick Look**: Press Space in Finder to see what’s inside a folder or an archive without opening it. Code, databases, web fonts, books, and installer packages also have their own previews. To turn it off, click Quick Look Extensions… in Settings › Finder Menu.
+- **Displays**: The Displays page now shows all your displays at their real sizes, arranged as in macOS, each with its own brightness slider. Click a display to see its controls in its picture. Under Color at the bottom, turn True Tone or Night Shift on, and set Night Shift’s hours and color temperature.
+- **Read Aloud**: Each text in a translation now has its own Read Aloud and Copy buttons. Choose a voice for each language and the reading speed, or have single words read automatically, in Settings › Translation. By default, text you have read aloud is sent to Microsoft’s online voices. To keep it on your Mac, set Default Source to This Mac’s Voices. Your Mac’s voices are also used when you’re offline.
+
+### Improved
+
+- **Capture**: As soon as you select an area, a toolbar now appears next to it so you can mark up the screenshot first. Press Return to finish. Scrolling captures and captures of all screens open in the editor. To finish right away as before, set After Taking a Screenshot to Finish Directly in Screenshots settings. If you already chose an option, it stays.
+- Launcher now uses the glass style by default, and its height follows what it shows.
+- **Capture**: Your screens stay at full brightness when you start a capture. Only the display you select on dims, and it fades in and out. The pointer turns into a crosshair as soon as you can select. Memory used by large screenshots is released when you’re done with them, and a recording with click effects turned on saves faster when it has no clicks.
+- **Controllers**: The DualSense, DualShock 4, Xbox and Switch Pro controllers have new, realistic pictures, and their labels no longer run across other buttons. A DualSense is shown in its own color when Meso can read it, and you can change the color under Sticks and More.
+- **Scrolling Capture**: The preview now follows your scrolling smoothly, however long the page gets. Auto-scroll moves at a steady pace instead of in jumps, and goes back by itself when it misses a part.
+- **Screen Recording**: Recordings with the spotlight or drawings save up to five times faster, and GIFs of them up to twelve times faster. Saving and exporting show about how long is left, and you can export a smaller file. With the camera on, recording starts without waiting for its picture. Dragging through a recording in the editor follows the pointer more closely.
+- **Preview Cards**: Recordings have their own preview card setting, on by default, so turning cards off for screenshots no longer hides them after recordings.
+- **Screen Recording**: Choose which buttons the recording bar shows. You can turn on Auto Zoom before you record, mute the microphone while recording, and discard a recording from the More menu. If Meso quits before a recording is saved, it’s saved the next time Meso opens. If you were editing it, the editor opens again with your changes.
+- **Capture**: Drawings and collages you haven’t finished come back after Meso quits. Tools start as you last set them, every picture editor zooms with the trackpad, and you can bring back the last preview card you closed.
+- **Windows**: Windows settings now start with a picture of each way to arrange windows. While the switcher is open, press / to filter, W to close a window, or M to minimize it. Full-screen and minimized windows are listed too.
+- **Mouse**: Smooth scrolling now coasts like a trackpad, and turning the wheel back one notch stops it. You can hold a button to zoom with the wheel, and ignore the accidental double-clicks of a worn button. On Logitech mice without a gesture button, such as MX Anywhere, MX Vertical, and Lift, you can now hold another button and swipe.
+- **Volume Keys**: When sound plays through a display that macOS can’t set the volume of, the volume keys now set the display’s own volume if it has one.
+- **Voice Input**: Hold the Siri button on a Siri Remote to dictate. With Qwen3-ASR, Meso can use the text near the cursor to get names and terms right. Turn it on in Speech Recognition; the text stays on your Mac.
+- **Doubao and WeType**: You can now assign voice input with Doubao or WeType to a button or a recipe, separately from Voice Input. While you hold a button on a Siri Remote, they listen through the remote’s microphone, then go back to their own. For WeType, this works with version 3.0.3.
+- **Settings**: Settings now opens in the main window, and you can move it to a separate one. Search lists the settings themselves and goes straight to the one you choose.
+- **Menu Bar**: The panel for readings such as CPU, memory, and network is redesigned, with a picture for each reading.
+- With the Glass window style, menus, panels, and other floating windows now use Liquid Glass.
+- Dates, numbers, and sizes now follow Meso’s language as soon as you change it, without reopening Meso.
+- **Time**: Switching tabs, files, or windows within an app is now recorded within seconds. Watching a video or presenting no longer counts as time away, and local files opened in a browser are recorded with their title and location.
+- **Time**: Sorting time takes fewer clicks. Activities outside a project now always show “+ Project”, and its menu lists rules that also apply to later days first. Short breaks with the same app before and after can be counted as active time in one click. Built-in kinds of work now recognize more apps, including Claude, ChatGPT, Antigravity, Codex, and Notion.
+- **Time**: Works more like other Mac apps. Undo filing, edits, and deletions with ⌘Z, as far back as you need, and redo them with ⇧⌘Z. Click an activity to select it, move with the arrow keys, and double-click or press Return to open it. Click a bar in a chart to keep its value shown, or double-click to open that day and go back with ⌘[. Pinch to zoom the timeline smoothly, and drag the ends of the overview to choose the hours shown. Swipe left or right with two fingers to change the day or period. Drag an entry on the timeline to move it, or drag its ends to change its length. Control-click the timeline or a chart for more options.
+- Rows, cards, and buttons in Meso now use the standard arrow pointer. A hand appears only over links and things you can drag.
+- **Disk Cleanup**: The page is redesigned and shows what can be cleaned up by size and by how long it’s gone unchanged. After a scan, items that can be recreated and haven’t changed in 14 days are selected, and you can drag the line to include more or fewer. All Files now has a map of what takes up the most space. Nothing moves to the Trash until you confirm.
+- **Disk Cleanup**: Clicking an item now only selects it. Click its checkbox or press Space to mark it for removal, and double-click to open it. The list scrolls all the way down instead of being split into pages, and moving one item to the Trash no longer takes the other marked items with it.
+- **iPhone Documents**: Select several items with ⇧ or ⌘ as in Finder, double-click a folder to open it, and drag items to Finder to copy them to your Mac. The arrow keys now move through the whole list.
+- Removing a dictation, snippet, translation, or upload record can now be undone with Undo or ⌘Z shortly after.
+- **Capture**: Change the area while you mark up a screenshot: type a size, choose a ratio, draw it again on any display, or press Space to choose a window. If you adjust an area before you confirm it, the screenshot is finished right away, and Edit lets you mark it up first. The menus of preview cards and pinned pictures can translate an image, extract a table or formula, and send it to an AI chat.
+- **Clipboard**: ⌘1–⌘9 now paste the cards you can see, starting from the first one in view.
+- **Clipboard**: Copied pictures can still be previewed, pasted, and dragged after their original file is gone.
+- **Translation**: Choosing another language now translates the text on screen again, even while a translation is on its way.
+- **Devices**: The buttons below every device, and the cards they open, now follow one layout. Every 3D preview turns on from the same button in the title bar.
+- Meso’s window now opens while Meso is still starting, instead of waiting for it to finish.
+- **Shelf**: What’s on the shelf now appears as a small stack with its name and size, and each shelf stays expanded or collapsed as you left it. Expand it to see a list with thumbnails and sizes, and to copy the items, send them with AirDrop, or run an action. You can also preview a long text in full, and ⌘-click to select several items.
+- **Lists**: Lists you can search now also match pinyin, and ⌃N and ⌃P move through them like the arrow keys.
+- **Strokes**: Record new strokes on the mouse page too, and turn strokes off in a single app.
+- **Disks and Kindle**: If a drive or Kindle can’t be ejected, Meso says which app is using it and offers Force Eject. Sending books to an e-reader can be stopped and tried again.
+- **Importing Rules**: Importing now asks before replacing keys you’ve set, and you can undo it until you quit Meso Studio.
+- **iPhone**: Transfers show about how long is left, and say why when they fail. iPhone reconnects as soon as the network changes.
+- **Dictation**: If Apple Speech can’t finish a dictation, its recording is kept so you can try again.
+- **Volume**: Changing the volume from a mouse, a remote, or the edge of the trackpad now works the same way as the volume keys.
+
+### Fixed
+
+- Fixed scrolling captures stopping at the maximum length after a few seconds of slow scrolling.
+- Fixed scrolling captures joining pages wrongly, without saying so, after a quick flick.
+- Fixed click effects missing from recordings, and the pointer jumping, when nothing else on the screen was moving.
+- Fixed black corners in recordings of a single window.
+- Fixed a screenshot and its frame shaking against each other when you move or resize the selected area.
+- Fixed the corner you start from jumping while you select an area near the edge of a window.
+- Fixed a Return or Esc key you keep holding also finishing or discarding a screenshot, closing several preview cards one after another, or pasting from the clipboard after you mark up a picture.
+- Fixed the recording bar, camera, and keys shown while recording covering a screenshot you’re marking up.
+- Fixed a click sometimes capturing the whole window, or nothing, instead of the highlighted part.
+- Fixed the microphone sometimes staying on after you closed the teleprompter.
+- Fixed preview cards sometimes not closing by themselves after you swiped one away.
+- Fixed the recording editor not closing if you closed it just as a recording finished saving.
+- Fixed long names of files, computers, languages, and services not appearing on cards and while sending files.
+- Fixed the This Mac page and the USB topology being squeezed in a narrow window.
+- Fixed exports of your data including screenshots you had just removed.
+- Fixed button names being cut short in the recording editor and the formula window.
+- Fixed USB 2.0 accessories such as security keys being shown as blocked by macOS accessory security while they were working.
+- Fixed the Conversions page refusing every file you dropped on it or chose.
+- Fixed the brightness keys changing a MacBook’s built-in display in visible jumps. macOS now adjusts it, unless Notch shows the brightness level. To keep Meso’s on-screen display there, turn on “Adjust built-in display with Meso” on the display’s page.
+- Fixed the Copy button covering the color profile’s name on a display’s page.
+- Fixed the screen flashing when you finished, copied, or canceled a screenshot edited in place, most visibly with small ones.
+- Fixed desktop widgets asking you to open Meso for several minutes after you added the first one, while Meso was already open.
+- Fixed Canvas covering part of the screen in black when a window outside the view couldn’t be moved out of sight, or when windows were kept in both bottom corners.
+- Fixed Notch and Permissions settings still asking for calendar access after you allowed it.
+- Fixed long names not appearing in notices at the notch.
+- Fixed low battery notices for mice and keyboards whose battery only looked low for a moment as they reconnected.
+- **Time**: Meso 0.3.6 could delete a day’s earlier records if it was recording at midnight. Meso 0.3.7 fixed this, but records already deleted can’t be recovered. Saving now also keeps recorded time that would otherwise be lost.
+- Fixed Time giving up without saying so when its records couldn’t be opened. It now keeps trying, and the Time page says when records can’t be opened or saved, or when window titles or websites can’t be read.
+- Fixed Time counting hours in the lock screen as activity in records from before December. They now appear as time away.
+- Fixed Time exports leaving out days that hadn’t loaded yet, and failing for long periods. Names in a PDF also keep more room when many columns are shown.
+- Fixed an issue where snippet attachments could be deleted when Meso reopened after sync was turned off partway, and then from your other Macs once sync was back on.
+- Fixed Capture Text, Capture Table, Capture Formula, and Pick Color opening an extra card when run from a key or button set on a device’s page. For a key or button you’ve already set, choose the action again.
+- Fixed Meso Studio closing when System Settings quit and reopened Meso after you changed a permission.
+- Fixed settings not being kept for Stream Deck, SpaceMouse, Contour Shuttle, and SteelSeries mice.
+- Fixed recipes and key bindings no longer being merged one by one during sync once a key had been assigned.
+- Fixed a failed restore not being reported, and being tried again over newer data.
+- Fixed website sign-ins of plugins being left behind after you removed the plugin or erased all data.
+- Fixed free space being counted more than once when several volumes share the same disk.
+- Fixed a drive showing a failed speed test or capacity check from before it was unplugged, or results from another drive used in the same port.
+- Fixed file transfers from iPhone waiting up to 30 seconds to continue after your Mac was back.
+- Fixed the Batteries tile leaving out some devices, including ones asleep with a low battery.
+- Fixed failed automatic iPhone backups not being reported.
+- Fixed Clean Mode not saying why it couldn’t start from a recipe or shortcut.
+
+### Updates
+
+- This build follows the Beta channel and updates itself to later betas.
+]]></description>
+            <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14823/Meso-0.3.10-beta.14823-apple-silicon.tar.xz" length="41086032" type="application/octet-stream" sparkle:edSignature="SPoM83Y5/5JhV9+B+fhVApZIWjGbYfasuoOZDBrhvCpj032WncDy0JumLUrvfjMGBX23yJCVvBSCypvqFlz8Cg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14823/Meso14823-14821-apple-silicon.delta" sparkle:deltaFrom="14821" length="7179254" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="fnOwAQ0/7wPUqH+cp9hdvy/YrsDD5K8+rCRfUDjcBdft6bNO/94pkNP7A5DDYm2c1nNkNo89VMnHvuXoum7gBw=="/>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14823/Meso14823-14782-apple-silicon.delta" sparkle:deltaFrom="14782" length="12213938" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="31MKfzDduqxbKzfCn0Awe1XGCqqoUPM8qY7Mvy6tNtgPb5RznUwPgESXdH23QTP/8mBtBAMCcnseGLKR/Z34Dw=="/>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14823/Meso14823-14760-apple-silicon.delta" sparkle:deltaFrom="14760" length="12689206" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="N5U0tnr8pnVpmEKVIaJUBX5vT2HYCB8kX5J5jT66kqBSWy6PkGjNuMi1nVjhcX8L3WVhKhMaeC6jLjV31/obBQ=="/>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14823/Meso14823-14756-apple-silicon.delta" sparkle:deltaFrom="14756" length="12730546" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ORhm28zPQLGIAwT6iOmU9dwIc7cmAzdFjaP2+vCEsx4kBnpemWtIN08eEylX3tgKSEECjn49BvoYT+8zLXX7CQ=="/>
+                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14823/Meso14823-14701-apple-silicon.delta" sparkle:deltaFrom="14701" length="16307282" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="1k4B2gEpp2hYuX5hPH0w960OVB/w4BFjbYrTS1bXGmmCuPKQbK/6YmrKWUTz3NxQBxq7KOfRMDZHcpsmPXEFCA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>0.3.10</title>
             <pubDate>Fri, 01 Jan 2027 19:07:26 +0800</pubDate>
             <link>https://github.com/linmi/meso/releases</link>
             <sparkle:channel>beta</sparkle:channel>
@@ -266,127 +404,6 @@ This beta previews what’s coming in 0.3.10. It has had less testing than stabl
                 <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14782/Meso14782-14701-apple-silicon.delta" sparkle:deltaFrom="14701" length="12367958" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="dOf4cedVwTlux09sWPMH3n3bQoneZWaF0H+E+BswiDZHsV0HodJ447PrtBgY2RevUuBx/cUMtrTHPi2d7TkABg=="/>
                 <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14782/Meso14782-14696-apple-silicon.delta" sparkle:deltaFrom="14696" length="12416166" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="lLbzDtsclCAIW9YN3YhzCrqCgvQ1+ORYFWciVjjnfs8MwZzRCBw+V5VlwMc8SnBKvyq5Q9Bv9nnimr4GZ/PRAQ=="/>
                 <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14782/Meso14782-13912-apple-silicon.delta" sparkle:deltaFrom="13912" length="30653034" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="HoEGugK0MFbpGNZL4bN0/99/G2BfOjsgAD4ED1R5P9iSKemEsQEFAABb6c0M5DxU1OoOIL0j7KbgsOMGxxYNCA=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.3.10</title>
-            <pubDate>Tue, 29 Dec 2026 02:46:50 +0800</pubDate>
-            <link>https://github.com/linmi/meso/releases</link>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:minimumUpdateVersion>1154</sparkle:minimumUpdateVersion>
-            <sparkle:version>14760</sparkle:version>
-            <sparkle:shortVersionString>0.3.10</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## Meso 0.3.10 Beta
-
-This beta previews what’s coming in 0.3.10. It has had less testing than stable releases: install it only if you’re happy to report what breaks.
-
-### New
-
-- **New Launcher First Screen**: Pinned items are now cards, and the ones that turn something on or off, such as Prevent Sleep and Dark Mode, show their current state. Widgets above them show your calendar, what’s playing, battery levels, and recent notices.
-- **Search Field Only**: Launcher can open as a single search field that expands as you type. Choose it in Launcher settings.
-- **Conversion Cards**: Type an amount such as “100 usd” or “8 mile” to convert it without naming a target. Swap the two sides, copy other currencies or units, and see 90 days of exchange rates.
-- **Color Cards**: Type a color to see its HEX, RGB, HSL, and OKLCH values, contrast with black and white text, shades, and matching colors.
-- **Launcher Finds More**: Type part of a name to find open windows and browser tabs, files you used recently, pages and options in System Settings, and menu commands of the app in front. You can also type what to do, such as “quit safari”. File searches now match the middle of a name, and type:, size:, and modified: narrow them.
-- **Notch While Closed**: The closed notch can show the cover and title of what’s playing, and the level when you press the volume or brightness keys. On a display without a notch, these appear in the menu bar. Turn them on in Notch settings.
-- **Time Goals and Break Reminders**: Set how long to spend each day, at least or at most, on a project, a kind of work, or everything. The Time page shows your progress, and Meso notifies you when you reach a goal or limit. In Time settings, you can also turn on a reminder to take a break. Recipes can start when a goal is reached or you’ve worked for a while without a break, and can check whether you’re in a meeting or away.
-- **Projects by Month, Quarter, and Year**: The Projects view in Time can now show a month, a quarter, or a year, as well as a day or 7 days. Exports can cover this quarter, last quarter, or last year.
-- **Capture History**: Captures are now laid out by day in their own shapes, and one you open fills the page, with the text in it beside it. Move through them with the arrow keys or the thumbnails below. Filter by kind or app, and select several to copy, remove, or combine. Removing no longer asks first, and you can undo it.
-- **Recording Editor**: The editor for screen recordings is redesigned. Cut out the middle of a recording, speed up parts of it, add zooms and move them where you want, and give each part its own camera layout. Advanced shows every setting beside the picture, including the pointer’s look, volume, and background noise. To edit as soon as you stop recording, choose Advanced from the menu next to the record button.
-- **Captions**: The recording editor can add captions, from your teleprompter script or the transcription service you set up. Correct them, show them in the video, or export them as an SRT file. If the service gives the time of each word, you can select words to cut them from the video, or cut all pauses or filler words at once.
-- **Send to AI Chat**: Paste selected text from the Action Bar, or items from clipboard history, into a chat in Claude, Codex, Antigravity, or Grok Build (formerly Cursor). Nothing is sent for you. It’s off for the clipboard until you turn it on in Clipboard settings. The Action Bar, clipboard, and screenshots each have a setting for how many chats to list, and the last one you sent to comes first. ⌘-click the Action Bar’s button, or give “Send Selection to Latest AI Chat” a shortcut, to skip the list; in the clipboard, press ⌘S. Choose an instruction such as “Explain this.” to send it along with the content; edit the list in Action Bar settings. Screenshots no longer show a message once they’re pasted; you can turn it back on in Screenshots settings.
-- **Feature Tour**: See what your devices and Meso’s tools can do together, then try capture, the clipboard, Shelf, and translation step by step. The tour opens once after first-time setup, and you can open it anytime in Settings › About.
-- **Manage Apps**: On This Mac, open Apps under Activity to see how much memory each app uses and which have gone unused for a while, turn off what runs in the background, update apps, and uninstall them with the files they leave behind. You can also save the license keys of apps you bought in the Keychain and find them later. Meso only reminds you by default. It doesn’t quit or update an app unless you ask or turn that on.
-- **Window Layouts**: Save where your windows are as a layout, then bring it back with a shortcut or automatically when the same displays are connected. In Windows settings, you can also choose the sizes a window goes through when you tile it again, add your own sizes, and set apps to always float.
-- **Archives**: Open an archive with Meso to expand it next to the original. ZIP and 7z archives with a password are supported, and you can choose to expand only some items. You can also compress files into a ZIP with a password, or check archives for damage.
-- **Quick Look**: Press Space in Finder to see what’s inside a folder or an archive without opening it. Code, databases, web fonts, books, and installer packages also have their own previews. To turn it off, click Quick Look Extensions… in Settings › Finder Menu.
-
-### Improved
-
-- **Capture**: As soon as you select an area, a toolbar now appears next to it so you can mark up the screenshot first. Press Return to finish. Scrolling captures and captures of all screens open in the editor. To finish right away as before, set After Taking a Screenshot to Finish Directly in Screenshots settings. If you already chose an option, it stays.
-- Launcher now uses the glass style by default, and its height follows what it shows.
-- **Capture**: Your screens stay at full brightness when you start a capture. Only the display you select on dims, and it fades in and out. The pointer turns into a crosshair as soon as you can select. Memory used by large screenshots is released when you’re done with them, and a recording with click effects turned on saves faster when it has no clicks.
-- **Controllers**: The DualSense, DualShock 4, Xbox and Switch Pro controllers have new, realistic pictures, and their labels no longer run across other buttons. A DualSense is shown in its own color when Meso can read it, and you can change the color under Sticks and More.
-- **Scrolling Capture**: The preview now follows your scrolling smoothly, however long the page gets. Auto-scroll moves at a steady pace instead of in jumps, and goes back by itself when it misses a part.
-- **Screen Recording**: Recordings with the spotlight or drawings save up to five times faster, and GIFs of them up to twelve times faster. Saving and exporting show about how long is left, and you can export a smaller file. With the camera on, recording starts without waiting for its picture. Dragging through a recording in the editor follows the pointer more closely.
-- **Preview Cards**: Recordings have their own preview card setting, on by default, so turning cards off for screenshots no longer hides them after recordings.
-- **Screen Recording**: Choose which buttons the recording bar shows. You can turn on Auto Zoom before you record, mute the microphone while recording, and discard a recording from the More menu. If Meso quits before a recording is saved, it’s saved the next time Meso opens. If you were editing it, the editor opens again with your changes.
-- **Capture**: Drawings and collages you haven’t finished come back after Meso quits. Tools start as you last set them, every picture editor zooms with the trackpad, and you can bring back the last preview card you closed.
-- **Windows**: Windows settings now start with a picture of each way to arrange windows. While the switcher is open, press / to filter, W to close a window, or M to minimize it. Full-screen and minimized windows are listed too.
-- **Mouse**: Smooth scrolling now coasts like a trackpad, and turning the wheel back one notch stops it. You can hold a button to zoom with the wheel, and ignore the accidental double-clicks of a worn button. On Logitech mice without a gesture button, such as MX Anywhere, MX Vertical, and Lift, you can now hold another button and swipe.
-- **Volume Keys**: When sound plays through a display that macOS can’t set the volume of, the volume keys now set the display’s own volume if it has one.
-- **Voice Input**: Hold the Siri button on a Siri Remote to dictate. With Qwen3-ASR, Meso can use the text near the cursor to get names and terms right. Turn it on in Speech Recognition; the text stays on your Mac.
-- **Doubao and WeType**: You can now assign voice input with Doubao or WeType to a button or a recipe, separately from Voice Input. While you hold a button on a Siri Remote, they listen through the remote’s microphone, then go back to their own. For WeType, this works with version 3.0.3.
-- **Settings**: Settings now opens in the main window, and you can move it to a separate one. Search lists the settings themselves and goes straight to the one you choose.
-- **Menu Bar**: The panel for readings such as CPU, memory, and network is redesigned, with a picture for each reading.
-- With the Glass window style, menus, panels, and other floating windows now use Liquid Glass.
-- Dates, numbers, and sizes now follow Meso’s language as soon as you change it, without reopening Meso.
-- **Time**: Switching tabs, files, or windows within an app is now recorded within seconds. Watching a video or presenting no longer counts as time away, and local files opened in a browser are recorded with their title and location.
-- **Time**: Sorting time takes fewer clicks. Activities outside a project now always show “+ Project”, and its menu lists rules that also apply to later days first. Short breaks with the same app before and after can be counted as active time in one click. Built-in kinds of work now recognize more apps, including Claude, ChatGPT, Antigravity, Codex, and Notion.
-- **Time**: Works more like other Mac apps. Undo filing, edits, and deletions with ⌘Z, as far back as you need, and redo them with ⇧⌘Z. Click an activity to select it, move with the arrow keys, and double-click or press Return to open it. Click a bar in a chart to keep its value shown, or double-click to open that day and go back with ⌘[. Pinch to zoom the timeline smoothly, and drag the ends of the overview to choose the hours shown. Swipe left or right with two fingers to change the day or period. Drag an entry on the timeline to move it, or drag its ends to change its length. Control-click the timeline or a chart for more options.
-- Rows, cards, and buttons in Meso now use the standard arrow pointer. A hand appears only over links and things you can drag.
-- **Disk Cleanup**: The page is redesigned and shows what can be cleaned up by size and by how long it’s gone unchanged. After a scan, items that can be recreated and haven’t changed in 14 days are selected, and you can drag the line to include more or fewer. All Files now has a map of what takes up the most space. Nothing moves to the Trash until you confirm.
-- **Disk Cleanup**: Clicking an item now only selects it. Click its checkbox or press Space to mark it for removal, and double-click to open it. The list scrolls all the way down instead of being split into pages, and moving one item to the Trash no longer takes the other marked items with it.
-- **iPhone Documents**: Select several items with ⇧ or ⌘ as in Finder, double-click a folder to open it, and drag items to Finder to copy them to your Mac. The arrow keys now move through the whole list.
-- Removing a dictation, snippet, translation, or upload record can now be undone with Undo or ⌘Z shortly after.
-- **Capture**: Change the area while you mark up a screenshot: type a size, choose a ratio, draw it again on any display, or press Space to choose a window. If you adjust an area before you confirm it, the screenshot is finished right away, and Edit lets you mark it up first. The menus of preview cards and pinned pictures can translate an image, extract a table or formula, and send it to an AI chat.
-- **Clipboard**: ⌘1–⌘9 now paste the cards you can see, starting from the first one in view.
-- **Shelf**: Preview a long text in full, and ⌘-click to select several items.
-- **Lists**: Lists you can search now also match pinyin, and ⌃N and ⌃P move through them like the arrow keys.
-- **Strokes**: Record new strokes on the mouse page too, and turn strokes off in a single app.
-- **Disks and Kindle**: If a drive or Kindle can’t be ejected, Meso says which app is using it and offers Force Eject. Sending books to an e-reader can be stopped and tried again.
-- **Importing Rules**: Importing now asks before replacing keys you’ve set, and you can undo it until you quit Meso Studio.
-- **iPhone**: Transfers show about how long is left, and say why when they fail. iPhone reconnects as soon as the network changes.
-- **Dictation**: If Apple Speech can’t finish a dictation, its recording is kept so you can try again.
-- **Volume**: Changing the volume from a mouse, a remote, or the edge of the trackpad now works the same way as the volume keys.
-
-### Fixed
-
-- Fixed scrolling captures stopping at the maximum length after a few seconds of slow scrolling.
-- Fixed scrolling captures joining pages wrongly, without saying so, after a quick flick.
-- Fixed click effects missing from recordings, and the pointer jumping, when nothing else on the screen was moving.
-- Fixed black corners in recordings of a single window.
-- Fixed a screenshot and its frame shaking against each other when you move or resize the selected area.
-- Fixed the corner you start from jumping while you select an area near the edge of a window.
-- Fixed button names being cut short in the recording editor and the formula window.
-- Fixed USB 2.0 accessories such as security keys being shown as blocked by macOS accessory security while they were working.
-- Fixed the Conversions page refusing every file you dropped on it or chose.
-- Fixed the brightness keys changing a MacBook’s built-in display in visible jumps. macOS now adjusts it, unless Notch shows the brightness level. To keep Meso’s on-screen display there, turn on “Adjust built-in display with Meso” on the display’s page.
-- Fixed the Copy button covering the color profile’s name on a display’s page.
-- Fixed the screen flashing when you finished, copied, or canceled a screenshot edited in place, most visibly with small ones.
-- Fixed desktop widgets asking you to open Meso for several minutes after you added the first one, while Meso was already open.
-- Fixed Canvas covering part of the screen in black when a window outside the view couldn’t be moved out of sight, or when windows were kept in both bottom corners.
-- Fixed Notch and Permissions settings still asking for calendar access after you allowed it.
-- Fixed long names not appearing in notices at the notch.
-- Fixed low battery notices for mice and keyboards whose battery only looked low for a moment as they reconnected.
-- **Time**: Meso 0.3.6 could delete a day’s earlier records if it was recording at midnight. Meso 0.3.7 fixed this, but records already deleted can’t be recovered. Saving now also keeps recorded time that would otherwise be lost.
-- Fixed Time giving up without saying so when its records couldn’t be opened. It now keeps trying, and the Time page says when records can’t be opened or saved, or when window titles or websites can’t be read.
-- Fixed Time counting hours in the lock screen as activity in records from before December. They now appear as time away.
-- Fixed Time exports leaving out days that hadn’t loaded yet, and failing for long periods. Names in a PDF also keep more room when many columns are shown.
-- Fixed an issue where snippet attachments could be deleted when Meso reopened after sync was turned off partway, and then from your other Macs once sync was back on.
-- Fixed Capture Text, Capture Table, Capture Formula, and Pick Color opening an extra card when run from a key or button set on a device’s page. For a key or button you’ve already set, choose the action again.
-- Fixed Meso Studio closing when System Settings quit and reopened Meso after you changed a permission.
-- Fixed settings not being kept for Stream Deck, SpaceMouse, Contour Shuttle, and SteelSeries mice.
-- Fixed recipes and key bindings no longer being merged one by one during sync once a key had been assigned.
-- Fixed a failed restore not being reported, and being tried again over newer data.
-- Fixed website sign-ins of plugins being left behind after you removed the plugin or erased all data.
-- Fixed free space being counted more than once when several volumes share the same disk.
-- Fixed the Batteries tile leaving out some devices, including ones asleep with a low battery.
-- Fixed failed automatic iPhone backups not being reported.
-- Fixed Clean Mode not saying why it couldn’t start from a recipe or shortcut.
-
-### Updates
-
-- This build follows the Beta channel and updates itself to later betas.
-]]></description>
-            <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14760/Meso-0.3.10-beta.14760-apple-silicon.tar.xz" length="41024968" type="application/octet-stream" sparkle:edSignature="ESZ4EWF2TzoE9g05rdGq8PzjfCYysGkihuXp2vJzDCwICKwpQw6mfA3tMTWeLT6SuyyyhJ/Mc1qt6IatWelcAg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14760/Meso14760-14756-apple-silicon.delta" sparkle:deltaFrom="14756" length="944354" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+0fVAF9YbM3J+9yeSHJDK2+PYqSrqQM8No02jj3WxQvyqbmTr2iDjv3px3xZ9HvAwq5T8zrZFn0koq4Ud7T0Dg=="/>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14760/Meso14760-14701-apple-silicon.delta" sparkle:deltaFrom="14701" length="12001550" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="56+6yy93tr6EiYAE09yxkmnhOch5G37RFgOqmORREDLamh9Bog+hoFEOsETTBpJHFfcCZW0sqGe6ZwAsRRLCCQ=="/>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14760/Meso14760-14696-apple-silicon.delta" sparkle:deltaFrom="14696" length="12069370" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="4IAqSlxU6Tu3ybl77B0G2wbN1WdUOMNy1c+v7XjwW9gCNA2N4un2f+pRpMYsPKqu9dZMN/o5VPjvkYmEZEJnCw=="/>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14760/Meso14760-13912-apple-silicon.delta" sparkle:deltaFrom="13912" length="30488058" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="xmUr6j2Pgy5RaU23y6AIeVya8mvFHZ8VrF/axrX0Lsc1oR9JBXi0ve8QafRv8Kdkdea8qI6viW3nmIKv/r9RAA=="/>
-                <enclosure url="https://github.com/linmi/meso/releases/download/v0.3.10-beta.14760/Meso14760-13858-apple-silicon.delta" sparkle:deltaFrom="13858" length="30968902" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="coZMl6Flu5wz9zDBh7tufDsNjbD02LCQ5C6E2PD3NVLnD1//3htT3lpj0Zcsg2kgMB8C7qFmB4iZEKjQTBB4CA=="/>
             </sparkle:deltas>
         </item>
         <item>
